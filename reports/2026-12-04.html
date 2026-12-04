@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>每日技术雷达 · 2026-12-04</title>
+<style>
+  :root { --bg:#f4f6fb; --card:#fff; --ink:#1f2430; --sub:#6b7280; --line:#e7eaf2;
+           --accent:#4f6ef7; --accent-soft:#eef1ff; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink);
+         font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif; line-height:1.6; }
+  .wrap { max-width:1080px; margin:0 auto; padding:28px 18px 60px; }
+  header { background:linear-gradient(135deg,#4f6ef7,#7a5cf0); color:#fff;
+            border-radius:18px; padding:26px 28px; margin-bottom:22px; }
+  header h1 { margin:0 0 6px; font-size:22px; }
+  header p { margin:0; opacity:.9; font-size:14px; }
+  h2 { font-size:17px; margin:26px 0 12px; padding-left:10px; border-left:4px solid var(--accent); }
+  .grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(310px,1fr)); gap:14px; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:14px;
+           padding:16px; display:flex; flex-direction:column; gap:10px; }
+  .card:hover { box-shadow:0 6px 20px rgba(79,110,247,.12); }
+  .card-head { display:flex; justify-content:space-between; gap:8px; align-items:flex-start; }
+  .name { font-weight:700; font-size:15px; color:var(--ink); text-decoration:none; word-break:break-all; }
+  .name:hover { color:var(--accent); }
+  .new { font-size:13px; }
+  .badges { display:flex; flex-wrap:wrap; gap:6px; }
+  .badge { font-size:12px; color:var(--sub); background:var(--bg); border-radius:999px; padding:3px 10px; }
+  .badge.lang { color:var(--accent); background:var(--accent-soft); }
+  .intro { margin:0; font-size:14px; color:#333845; flex:1; }
+  .card-foot { display:flex; justify-content:space-between; align-items:center; }
+  .cta { font-size:13px; color:var(--accent); text-decoration:none; font-weight:600; }
+</style>
+</head>
+<body><div class="wrap">
+  <header><h1>📡 每日技术雷达</h1>
+  <p>2026-12-04 · 无人机巡检 / 电力视觉缺陷检测 / AI 编程 / AI 应用 / Agent / RAG / LLM 模型与推理 / Skills / MCP / 提示词生态 / 本体 / 知识图谱 / 语义网 · 每日自动更新</p></header>
+  
+    <section><h2>一、GitHub 新星库（近 7 天新建）</h2><div class="grid">
+    <article class="card">
+      <div class="card-head"><a class="name" href="https://github.com/zellige-ai/basinkv">zellige-ai/basinkv</a></div>
+      <div class="badges">
+        <span class="badge">⭐ 177</span>
+        <span class="badge">🍴 13</span>
+        <span class="badge lang">Python</span>
+      </div>
+      <p class="intro">📝 用于llama.cpp、SGLang和vLLM V1的有限VRAM稀疏KV缓存服务</p>
+      <div class="card-foot"><span></span><a class="cta" href="https://github.com/zellige-ai/basinkv">访问仓库 →</a></div>
+    </article>
+    <article class="card">
+      <div class="card-head"><a class="name" href="https://github.com/tobi/dgx-station-autoresearch">tobi/dgx-station-autoresearch</a></div>
+      <div class="badges">
+        <span class="badge">⭐ 173</span>
+        <span class="badge">🍴 19</span>
+        <span class="badge lang">Rust</span>
+      </div>
+      <p class="intro">📝 面向 NVIDIA DGX Station GB300 的自主研发 Rust + SM103 CUDA LLM 推理引擎</p>
+      <div class="card-foot"><span></span><a class="cta" href="https://github.com/tobi/dgx-station-autoresearch">访问仓库 →</a></div>
+    </article>
+    <article class="card">
+      <div class="card-head"><a class="name" href="https://github.com/Morrowmake/fitq">Morrowmake/fitq</a></div>
+      <div class="badges">
+        <span class="badge">⭐ 27</span>
+        <span class="badge">🍴 0</span>
+        <span class="badge lang">Python</span>
+      </div>
+      <p class="intro">📝 FITQ（最少指令格形量化）— 开放格式规范、C99/Python 参考解码器和一致性向量</p>
+      <div class="card-foot"><span></span><a class="cta" href="https://github.com/Morrowmake/fitq">访问仓库 →</a></div>
+    </article>
+    <article class="card">
+      <div class="card-head"><a class="name" href="https://github.com/anandapurva55/antimicrobial-stewardship-causal-inference-llm-agent-benchmark">anandapurva55/antimicrobial-stewardship-causal-inference-llm-agent-benchmark</a></div>
+      <div class="badges">
+        <span class="badge">⭐ 24</span>
+        <span class="badge">🍴 2</span>
+        <span class="badge lang">Python</span>
+      </div>
+      <p class="intro">📝 针对抗菌药物管理计划的因果推断，LLM 代理的基准：基于合成医院数据的生存分析、交错双重差分、异质性处理效应和混合模型</p>
+      <div class="card-foot"><span></span><a class="cta" href="https://github.com/anandapurva55/antimicrobial-stewardship-causal-inference-llm-agent-benchmark">访问仓库 →</a></div>
+    </article>
+    <article class="card">
+      <div class="card-head"><a class="name" href="https://github.com/Adjureee/mcp-bench">Adjureee/mcp-bench</a></div>
+      <div class="badges">
+        <span class="badge">⭐ 56</span>
+        <span class="badge">🍴 0</span>
+        <span class="badge lang">TypeScript</span>
+      </div>
+      <p class="intro">📝 用于模型上下文协议 (MCP) 服务器的确定性合规性、安全性、工具中毒和令牌膨胀基准测试运行器</p>
+      <div class="card-foot"><span></span><a class="cta" href="https://github.com/Adjureee/mcp-bench">访问仓库 →</a></div>
+    </article>
+    <article class="card">
+      <div class="card-head"><a class="name" href="https://github.com/XTxiaoting14332/gemini-agent-mcp">XTxiaoting14332/gemini-agent-mcp</a></div>
+      <div class="badges">
+        <span class="badge">⭐ 33</span>
+        <span class="badge">🍴 4</span>
+        <span class="badge lang">TypeScript</span>
+      </div>
+      <p class="intro">📝 一款远程 MCP（模型上下文协议）代理工具，让 Gemini Web 或 CLI 客户端能够通过轻量级网关，在 NAT 后的本地计算机上检查工作区、读取和编辑文件、跟踪差异以及执行 Shell 命令。</p>
+      <div class="card-foot"><span></span><a class="cta" href="https://github.com/XTxiaoting14332/gemini-agent-mcp">访问仓库 →</a></div>
+    </article>
+    <article class="card">
+      <div class="card-head"><a class="name" href="https://github.com/qduijvh04/MCP-Server-Lighter">qduijvh04/MCP-Server-Lighter</a></div>
+      <div class="badges">
+        <span class="badge">⭐ 29</span>
+        <span class="badge">🍴 3</span>
+        <span class="badge lang">Python</span>
+      </div>
+      <p class="intro">📝 Lighter 的 MCP 服务器 — 一款模型上下文协议服务器，让 Claude、Cursor 和 Cline 能够以自然语言查询 Lighter (lighter.xyz) 的交易量、积分、排名和空投资格。只读 — 仅限公共端点，</p>
+      <div class="card-foot"><span></span><a class="cta" href="https://github.com/qduijvh04/MCP-Server-Lighter">访问仓库 →</a></div>
+    </article>
+    </div></section>
+    <section><h2>二、GitHub 活跃热库（24h 内更新）</h2><div class="grid">
+    <article class="card">
+      <div class="card-head"><a class="name" href="https://github.com/morluto/rea">morluto/rea</a></div>
+      <div class="badges">
+        <span class="badge">⭐ 488.6k</span>
+        <span class="badge">🍴 118.1k</span>
+        <span class="badge lang">TypeScript</span>
+      </div>
+      <p class="intro">📝 使用代理对任何内容进行逆向工程，从应用程序行为到原生二进制文件。</p>
+      <div class="card-foot"><span></span><a class="cta" href="https://github.com/morluto/rea">访问仓库 →</a></div>
+    </article>
+    <article class="card">
+      <div class="card-head"><a class="name" href="https://github.com/NousResearch/hermes-agent">NousResearch/hermes-agent</a></div>
+      <div class="badges">
+        <span class="badge">⭐ 268.1k</span>
+        <span class="badge">🍴 61.1k</span>
+        <span class="badge lang">Python</span>
+      </div>
+      <p class="intro">📝 与您共同成长的代理商</p>
+      <div class="card-foot"><span></span><a class="cta" href="https://github.com/NousResearch/hermes-agent">访问仓库 →</a></div>
+    </article>
+    <article class="card">
+      <div class="card-head"><a class="name" href="https://github.com/anomalyco/opencode">anomalyco/opencode</a></div>
+      <div class="badges">
+        <span class="badge">⭐ 230.9k</span>
+        <span class="badge">🍴 31.5k</span>
+        <span class="badge lang">TypeScript</span>
+      </div>
+      <p class="intro">📝 开源编码代理。</p>
+      <div class="card-foot"><span></span><a class="cta" href="https://github.com/anomalyco/opencode">访问仓库 →</a></div>
+    </article>
+    <article class="card">
+      <div class="card-head"><a class="name" href="https://github.com/firecrawl/firecrawl">firecrawl/firecrawl</a></div>
+      <div class="badges">
+        <span class="badge">⭐ 216.3k</span>
+        <span class="badge">🍴 11.5k</span>
+        <span class="badge lang">TypeScript</span>
+      </div>
+      <p class="intro">📝 Firecrawl 是一种知识基础设施，旨在让您的代理更智能。它将您的代理连接到网络，并连接到我们的全方位图书馆Alexandria。</p>
+      <div class="card-foot"><span></span><a class="cta" href="https://github.com/firecrawl/firecrawl">访问仓库 →</a></div>
+    </article>
+    <article class="card">
+      <div class="card-head"><a class="name" href="https://github.com/n8n-io/n8n">n8n-io/n8n</a></div>
+      <div class="badges">
+        <span class="badge">⭐ 213.0k</span>
+        <span class="badge">🍴 61.7k</span>
+        <span class="badge lang">TypeScript</span>
+      </div>
+      <p class="intro">📝 具备原生 AI 功能的公平代码工作流自动化平台。将可视化构建与自定义代码相结合，支持自托管或云端，提供 400 多种集成。</p>
+      <div class="card-foot"><span></span><a class="cta" href="https://github.com/n8n-io/n8n">访问仓库 →</a></div>
+    </article>
+    <article class="card">
+      <div class="card-head"><a class="name" href="https://github.com/ollama/ollama">ollama/ollama</a></div>
+      <div class="badges">
+        <span class="badge">⭐ 189.0k</span>
+        <span class="badge">🍴 19.4k</span>
+        <span class="badge lang">Go</span>
+      </div>
+      <p class="intro">📝 使用 Inkling、Kimi、GLM、MiniMax、DeepSeek、gpt-oss、Qwen、Gemma 和其他模型快速上手。</p>
+      <div class="card-foot"><span></span><a class="cta" href="https://github.com/ollama/ollama">访问仓库 →</a></div>
+    </article>
+    <article class="card">
+      <div class="card-head"><a class="name" href="https://github.com/Significant-Gravitas/AutoGPT">Significant-Gravitas/AutoGPT</a></div>
+      <div class="badges">
+        <span class="badge">⭐ 188.3k</span>
+        <span class="badge">🍴 45.8k</span>
+        <span class="badge lang">Python</span>
+      </div>
+      <p class="intro">📝 AutoGPT为您提供一支由人工智能专家组成的团队，负责研究、内容、销售和运营。使用托管平台，或使用您自己的基础设施和模型访问权限进行自托管。</p>
+      <div class="card-foot"><span></span><a class="cta" href="https://github.com/Significant-Gravitas/AutoGPT">访问仓库 →</a></div>
+    </article>
+    <article class="card">
+      <div class="card-head"><a class="name" href="https://github.com/open-webui/open-webui">open-webui/open-webui</a></div>
+      <div class="badges">
+        <span class="badge">⭐ 160.2k</span>
+        <span class="badge">🍴 23.2k</span>
+        <span class="badge lang">Svelte</span>
+      </div>
+      <p class="intro">📝 用户友好的 AI 界面（支持 Ollama、OpenAI API 等）</p>
+      <div class="card-foot"><span></span><a class="cta" href="https://github.com/open-webui/open-webui">访问仓库 →</a></div>
+    </article>
+    </div></section>
+    <section><h2>三、Hugging Face 论文日榜</h2><div class="grid">
+    <article class="card">
+      <div class="card-head"><a class="name" href="https://huggingface.co/papers/2612.02442">Freehand: The Bitter Lesson Comes to Agent Harnesses</a></div>
+      <div class="badges"><span class="badge">👍166</span></div>
+      <p class="intro">📝 “苦涩的教训”认为，我们嵌入人工智能系统中的知识起初会有所帮助，但最终会被通用方法所超越。我们表明，这一教训现在已经适用于智能体框架。主流的控制框架在很大程度上决定了</p>
+      <div class="card-foot"><span></span><a class="cta" href="https://huggingface.co/papers/2612.02442">查看论文 →</a></div>
+    </article>
+    <article class="card">
+      <div class="card-head"><a class="name" href="https://huggingface.co/papers/2407.16741">OpenDevin: An Open Platform for AI Software Developers as Generalist
+  Agents</a></div>
+      <div class="badges"><span class="badge">👍88</span></div>
+      <p class="intro">📝 软件是我们人类所拥有的最强大工具之一；它使熟练的程序员能够以复杂而深刻的方式与世界互动。与此同时，得益于大型语言模型（LLM）的改进，</p>
+      <div class="card-foot"><span></span><a class="cta" href="https://huggingface.co/papers/2407.16741">查看论文 →</a></div>
+    </article>
+    <article class="card">
+      <div class="card-head"><a class="name" href="https://huggingface.co/papers/2611.38151">VideoRSI: Verifiable Self-Improvement for Code-to-Video Generation</a></div>
+      <div class="badges"><span class="badge">👍52</span></div>
+      <p class="intro">📝 可执行环境让编码代理能够自我完善；关键在于可靠的程序验证。在代码生成视频的过程中，LLM导演编写一个3D场景程序，由视频模型进行逼真渲染。</p>
+      <div class="card-foot"><span></span><a class="cta" href="https://huggingface.co/papers/2611.38151">查看论文 →</a></div>
+    </article>
+    <article class="card">
+      <div class="card-head"><a class="name" href="https://huggingface.co/papers/2412.20138">TradingAgents: Multi-Agents LLM Financial Trading Framework</a></div>
+      <div class="badges"><span class="badge">👍173</span></div>
+      <p class="intro">📝 在使用由大型语言模型（LLM）驱动的智能体群体进行自动化问题解决方面，已经取得了显著进展。在金融领域，人们的工作主要集中在处理特定任务的单智能体系统上。</p>
+      <div class="card-foot"><span></span><a class="cta" href="https://huggingface.co/papers/2412.20138">查看论文 →</a></div>
+    </article>
+    <article class="card">
+      <div class="card-head"><a class="name" href="https://huggingface.co/papers/2605.03042">ARIS: Autonomous Research via Adversarial Multi-Agent Collaboration</a></div>
+      <div class="badges"><span class="badge">👍161</span></div>
+      <p class="intro">📝 本报告介绍了 ARIS（Auto-Research-in-sleep），这是一个用于自主研究的开源研究工具，包括其架构、保障机制和早期部署经验。代理系统 (agent sy) 的性能</p>
+      <div class="card-foot"><span></span><a class="cta" href="https://huggingface.co/papers/2605.03042">查看论文 →</a></div>
+    </article>
+    <article class="card">
+      <div class="card-head"><a class="name" href="https://huggingface.co/papers/2606.23050">Unlimited OCR Works</a></div>
+      <div class="badges"><span class="badge">👍113</span></div>
+      <p class="intro">📝 最近，以 DeepSeek OCR 为代表的端到端 OCR 模型再次将 OCR 推向了聚光灯下。一种普遍的观点认为，使用大型语言模型（LLM）作为解码器，可以让模型利用……</p>
+      <div class="card-foot"><span></span><a class="cta" href="https://huggingface.co/papers/2606.23050">查看论文 →</a></div>
+    </article>
+    <article class="card">
+      <div class="card-head"><a class="name" href="https://huggingface.co/papers/2509.22186">MinerU2.5: A Decoupled Vision-Language Model for Efficient
+  High-Resolution Document Parsing</a></div>
+      <div class="badges"><span class="badge">👍184</span></div>
+      <p class="intro">📝 我们隆重推出 MinerU2.5，这是一款拥有 12 亿参数的文档解析视觉-语言模型，在保持卓越计算效率的同时，实现了最先进的识别准确性。我们的方法采用从粗到</p>
+      <div class="card-foot"><span></span><a class="cta" href="https://huggingface.co/papers/2509.22186">查看论文 →</a></div>
+    </article>
+    <article class="card">
+      <div class="card-head"><a class="name" href="https://huggingface.co/papers/2603.16790">InCoder-32B: Code Foundation Model for Industrial Scenarios</a></div>
+      <div class="badges"><span class="badge">👍172</span></div>
+      <p class="intro">📝 近年来，代码大语言模型在通用编程任务方面取得了显著进展。然而，在需要对硬件语义进行推理的工业场景中，它们的性能会显著下降。</p>
+      <div class="card-foot"><span></span><a class="cta" href="https://huggingface.co/papers/2603.16790">查看论文 →</a></div>
+    </article>
+    <article class="card">
+      <div class="card-head"><a class="name" href="https://huggingface.co/papers/2610.22471">Has GPT-6-Astra Achieved Embodied Intelligence?</a></div>
+      <div class="badges"><span class="badge">👍133</span></div>
+      <p class="intro">📝 GPT-6-Astra 在机器人操作和导航方面展现出的能力水平，对为个别任务和具体实现构建专用模型的传统范式提出了挑战。在本报告中，我们提出以下问题：</p>
+      <div class="card-foot"><span></span><a class="cta" href="https://huggingface.co/papers/2610.22471">查看论文 →</a></div>
+    </article>
+    <article class="card">
+      <div class="card-head"><a class="name" href="https://huggingface.co/papers/2605.23904">SkillOpt: Executive Strategy for Self-Evolving Agent Skills</a></div>
+      <div class="badges"><span class="badge">👍219</span></div>
+      <p class="intro">📝 如今，智能体的技能是手工打造的、一次性生成的，或者是通过松散控制的自我修订演化而来的，这些方法中没有一种表现得像技能的深度学习优化器，也没有一种能够可靠地自我改进。</p>
+      <div class="card-foot"><span></span><a class="cta" href="https://huggingface.co/papers/2605.23904">查看论文 →</a></div>
+    </article>
+    <article class="card">
+      <div class="card-head"><a class="name" href="https://huggingface.co/papers/2612.02018">PrevisWorld: Benchmarking Agentic Video Creation through Multi-Level 3D Previsualization</a></div>
+      <div class="badges"><span class="badge">👍35</span></div>
+      <p class="intro">📝 现代视频生成器可以生成逼真的图像，但往往难以保持物理上的合理性，或遵循导演对场景布局、运动轨迹、互动和镜头布置的精确指示。</p>
+      <div class="card-foot"><span></span><a class="cta" href="https://huggingface.co/papers/2612.02018">查看论文 →</a></div>
+    </article>
+    </div></section>
+    <section><h2>四、arXiv 新提交</h2><div class="grid">
+    <article class="card">
+      <div class="card-head"><a class="name" href="https://arxiv.org/abs/2612.02466">Dissociating word retrieval from semantic control in lesioned language models</a></div>
+      <div class="badges"><span class="badge"></span></div>
+      <p class="intro">📝 公告类型：新摘要：语义性痴呆（SD）和语义性失语症（SA）会损害相同的语义任务，但它们的临床标志是揭示知识丧失还是知识无法获取仍存在争议，因为自然语言处理（NLP）模型可以识别出SD和SA患者的语言输出中的语义错误，但无法区分这两种疾病。</p>
+      <div class="card-foot"><span></span><a class="cta" href="https://arxiv.org/abs/2612.02466">查看论文 →</a></div>
+    </article>
+    <article class="card">
+      <div class="card-head"><a class="name" href="https://arxiv.org/abs/2612.02474">LeBox: A Self-Resetting, Self-Scoring Task Board for Low-Cost Real-World Evaluation of Robot Manipulation Policies</a></div>
+      <div class="badges"><span class="badge"></span></div>
+      <p class="intro">📝 公告类型：新摘要：要衡量任何机器人策略（包括学习型操作）在现实世界中的成功率，需要进行大量物理试验，并且每次试验的结束都需要由人将场景恢复到初始状态。</p>
+      <div class="card-foot"><span></span><a class="cta" href="https://arxiv.org/abs/2612.02474">查看论文 →</a></div>
+    </article>
+    <article class="card">
+      <div class="card-head"><a class="name" href="https://arxiv.org/abs/2612.02538">Language models as blind estimators of real-world health data</a></div>
+      <div class="badges"><span class="badge"></span></div>
+      <p class="intro">📝 公告类型：新摘要：人们越来越多地要求大型语言模型（LLM）提供定量健康事实，但大多数基准测试的是对已发布数据的记忆。我们测试了LLM是否能够估算真实</p>
+      <div class="card-foot"><span></span><a class="cta" href="https://arxiv.org/abs/2612.02538">查看论文 →</a></div>
+    </article>
+    <article class="card">
+      <div class="card-head"><a class="name" href="https://arxiv.org/abs/2612.02543">Answer-Only Accuracy Measures the Wrong Construct: An Anti-Guessing Verification-Gap Protocol for Trustworthy Olympiad-Math Evaluation</a></div>
+      <div class="badges"><span class="badge"></span></div>
+      <p class="intro">📝 公告类型：新摘要：仅答案准确性是 LLM 数学评估的默认协议，但在奥林匹克竞赛题目中，它衡量的是错误的结构：一个模型可以在没有任何有效中间步骤的情况下得出正确的最终答案，但它可能无法解决更复杂的问题。</p>
+      <div class="card-foot"><span></span><a class="cta" href="https://arxiv.org/abs/2612.02543">查看论文 →</a></div>
+    </article>
+    <article class="card">
+      <div class="card-head"><a class="name" href="https://arxiv.org/abs/2612.02556">SageVLA-D0: A Dual-System Framework for High-Frequency Interaction-Aware Dexterous Manipulation</a></div>
+      <div class="badges"><span class="badge"></span></div>
+      <p class="intro">📝 公告类型：新摘要：通用的视觉-语言-动作（VLA）策略可以生成任务级别的计划，但灵巧的操纵需要将正在进行的动作适应不断变化的接触条件，同时保持任务</p>
+      <div class="card-foot"><span></span><a class="cta" href="https://arxiv.org/abs/2612.02556">查看论文 →</a></div>
+    </article>
+    <article class="card">
+      <div class="card-head"><a class="name" href="https://arxiv.org/abs/2612.02557">Neso: Unlocking Robot-Use Capability in LLMs Efficiently via Reinforcement Learning</a></div>
+      <div class="badges"><span class="badge"></span></div>
+      <p class="intro">📝 公告类型：新摘要：我们隆重推出 Neso，这是一个开放权重机器人使用代理 (RUA) 系列，包含 40 亿参数和 270 亿参数两个版本，用于闭环机器人操作。两种模型均直接根据任务指令发出端效应器命令。</p>
+      <div class="card-foot"><span></span><a class="cta" href="https://arxiv.org/abs/2612.02557">查看论文 →</a></div>
+    </article>
+    <article class="card">
+      <div class="card-head"><a class="name" href="https://arxiv.org/abs/2612.02560">Polysemanticity Persists Across Layers: Multi-Concept Feature Descriptions for Vision Models</a></div>
+      <div class="badges"><span class="badge"></span></div>
+      <p class="intro">📝 公告类型：新摘要：自动化可解释性方法使用自然语言描述来表征由神经网络特征编码的概念。然而，用于视觉模型的方法通常会分配一个……</p>
+      <div class="card-foot"><span></span><a class="cta" href="https://arxiv.org/abs/2612.02560">查看论文 →</a></div>
+    </article>
+    <article class="card">
+      <div class="card-head"><a class="name" href="https://arxiv.org/abs/2612.02599">ARC3D: Agentic Reconstruction of Complete and Decomposable 3D Environments</a></div>
+      <div class="badges"><span class="badge"></span></div>
+      <p class="intro">📝 公告类型：新摘要：重建户外驾驶场景需要将部分观察到的建筑物、车辆和街道物体组装成一个连贯的 3D 世界。我们提出了 ARC3D，其中一个 LLM 智能体将</p>
+      <div class="card-foot"><span></span><a class="cta" href="https://arxiv.org/abs/2612.02599">查看论文 →</a></div>
+    </article>
+    <article class="card">
+      <div class="card-head"><a class="name" href="https://arxiv.org/abs/2612.02631">VISTA-CAD: Vision-Informed Structured Text-to-Parametric CAD with Deterministic Verification</a></div>
+      <div class="badges"><span class="badge"></span></div>
+      <p class="intro">📝 公告类型：新摘要：大型语言模型（LLM）可以根据文本和图像生成参数化CAD程序，但生成的程序通常包含几何误差。这些错误可能会因自我纠正而变得更糟。</p>
+      <div class="card-foot"><span></span><a class="cta" href="https://arxiv.org/abs/2612.02631">查看论文 →</a></div>
+    </article>
+    <article class="card">
+      <div class="card-head"><a class="name" href="https://arxiv.org/abs/2612.02632">fwDiT: Boosting Diffusion Transformers with Cross-Step Feature Forwarding</a></div>
+      <div class="badges"><span class="badge"></span></div>
+      <p class="intro">📝 公告类型：新摘要：扩散变压器（DiT）在视觉生成领域占据主导地位，但它们仍然需要依靠引导来生成高质量的样本，而这本身也存在缺点。我们发现了一个被忽视的瓶颈</p>
+      <div class="card-foot"><span></span><a class="cta" href="https://arxiv.org/abs/2612.02632">查看论文 →</a></div>
+    </article>
+    <article class="card">
+      <div class="card-head"><a class="name" href="https://arxiv.org/abs/2612.02653">CoLSI: A benchmark for cooperative UAV landing perception and surface tilt estimation</a></div>
+      <div class="badges"><span class="badge"></span></div>
+      <p class="intro">📝 公告类型：新摘要：无人机（UAV）协同着陆需要识别目标标记并测量其支撑面的倾斜度。透视和相机姿态在</p>
+      <div class="card-foot"><span></span><a class="cta" href="https://arxiv.org/abs/2612.02653">查看论文 →</a></div>
+    </article>
+    <article class="card">
+      <div class="card-head"><a class="name" href="https://arxiv.org/abs/2612.02673">DualBO: Diversity-Aware Candidate Generation and Semantics-Behavior Coupled Bayesian Optimization for Prompt Search</a></div>
+      <div class="badges"><span class="badge"></span></div>
+      <p class="intro">📝 公告类型：新摘要：黑盒提示优化受到生成候选方案的质量和候选方案选择的可靠性两方面的限制。基于直接反思的重写通常会产生类似的局部</p>
+      <div class="card-foot"><span></span><a class="cta" href="https://arxiv.org/abs/2612.02673">查看论文 →</a></div>
+    </article>
+    <article class="card">
+      <div class="card-head"><a class="name" href="https://arxiv.org/abs/2612.02676">Investigating the Robustness of Multi-Model Driving Perception to a Joint Physical Patch</a></div>
+      <div class="badges"><span class="badge"></span></div>
+      <p class="intro">📝 公告类型：新摘要：基于摄像头的自动驾驶系统依赖于密集感知模型，该模型从视频中联合估计运动、几何和语义。本演示展示了一个实时物理对抗补丁系统。</p>
+      <div class="card-foot"><span></span><a class="cta" href="https://arxiv.org/abs/2612.02676">查看论文 →</a></div>
+    </article>
+    <article class="card">
+      <div class="card-head"><a class="name" href="https://arxiv.org/abs/2612.02685">Aligning Arm-Guided Prosthetic Hands with Latent Human Intent through Uncertainty-Aware Semantic Reasoning</a></div>
+      <div class="badges"><span class="badge"></span></div>
+      <p class="intro">📝 公告类型：新摘要：基于视觉的半自主假手旨在通过管理抓握和松开动作来减轻用户的控制负担，同时由用户引导手臂。然而，现有的控制器依赖于近端</p>
+      <div class="card-foot"><span></span><a class="cta" href="https://arxiv.org/abs/2612.02685">查看论文 →</a></div>
+    </article>
+    <article class="card">
+      <div class="card-head"><a class="name" href="https://arxiv.org/abs/2612.02686">QUOTE: Query-Anchored Unbalanced Optimal Transport for Efficient Video Temporal Grounding</a></div>
+      <div class="badges"><span class="badge"></span></div>
+      <p class="intro">📝 公告类型：新摘要：密集帧采样提高了视频时间定位的时间覆盖范围，但同时显著增加了视频大型语言模型的视觉标记成本，而查询无关压缩则……</p>
+      <div class="card-foot"><span></span><a class="cta" href="https://arxiv.org/abs/2612.02686">查看论文 →</a></div>
+    </article>
+    <article class="card">
+      <div class="card-head"><a class="name" href="https://arxiv.org/abs/2612.02694">Deep Learning-Based Quantification of Visible Glass Beads in Pavement Markings</a></div>
+      <div class="badges"><span class="badge"></span></div>
+      <p class="intro">📝 公告类型：新公告摘要：逆反射性是用于评估路面标线夜间可见性的主要性能指标。虽然玻璃微珠具有逆反射性，但传统的逆反射性</p>
+      <div class="card-foot"><span></span><a class="cta" href="https://arxiv.org/abs/2612.02694">查看论文 →</a></div>
+    </article>
+    <article class="card">
+      <div class="card-head"><a class="name" href="https://arxiv.org/abs/2612.02704">Detecting Abliteration as a Projection of the Base Weights</a></div>
+      <div class="badges"><span class="badge"></span></div>
+      <p class="intro">📝 公告类型：新摘要：消融是一种廉价且常见的方法，可用于消除开放权重语言模型中的拒绝行为。由于它通过投影删除了权重矩阵的部分内容，因此基模型和经过消融的模型之间的差异</p>
+      <div class="card-foot"><span></span><a class="cta" href="https://arxiv.org/abs/2612.02704">查看论文 →</a></div>
+    </article>
+    <article class="card">
+      <div class="card-head"><a class="name" href="https://arxiv.org/abs/2612.02712">Language as a First-Class Citizen in Multimodal Representation Learning</a></div>
+      <div class="badges"><span class="badge"></span></div>
+      <p class="intro">📝 公告类型：新摘要：多模态大语言模型（MLLM）已成为将感知与语言联系起来的默认框架，但感知仍然与用于训练它的语言模型紧密相关。大多数</p>
+      <div class="card-foot"><span></span><a class="cta" href="https://arxiv.org/abs/2612.02712">查看论文 →</a></div>
+    </article>
+    <article class="card">
+      <div class="card-head"><a class="name" href="https://arxiv.org/abs/2612.02732">HAViST: Heterogeneous Audio-Visual Spatial-Temporal Distillation</a></div>
+      <div class="badges"><span class="badge"></span></div>
+      <p class="intro">📝 公告类型：新摘要：在资源受限的应用中，高效的视听感知对于实时多模态理解至关重要。为此，视听适配提供了一种轻量级解决方案，</p>
+      <div class="card-foot"><span></span><a class="cta" href="https://arxiv.org/abs/2612.02732">查看论文 →</a></div>
+    </article>
+    <article class="card">
+      <div class="card-head"><a class="name" href="https://arxiv.org/abs/2612.02737">MEANDER: Diagnosing and Bridging the Motion-Geometry Gap in Vision-Language Models</a></div>
+      <div class="badges"><span class="badge"></span></div>
+      <p class="intro">📝 公告类型：新摘要：视觉-语言模型（VLM）能否跨视角对 3D 运动轨迹进行推理，还是主要依赖于 2D 图像平面线索和外观捷径？为了研究这种运动-几何</p>
+      <div class="card-foot"><span></span><a class="cta" href="https://arxiv.org/abs/2612.02737">查看论文 →</a></div>
+    </article>
+    <article class="card">
+      <div class="card-head"><a class="name" href="https://arxiv.org/abs/2612.02741">CogArch: An Empirical Study of Human-Inspired Components in a Self-Improving Language Model Team</a></div>
+      <div class="badges"><span class="badge"></span></div>
+      <p class="intro">📝 公告类型：新摘要：语言模型在对正确答案进行反复微调时，在某些问题上可以变得更加准确，但在解决其他问题上的能力却会下降。我们构建了 CogArch（认知架构</p>
+      <div class="card-foot"><span></span><a class="cta" href="https://arxiv.org/abs/2612.02741">查看论文 →</a></div>
+    </article>
+    <article class="card">
+      <div class="card-head"><a class="name" href="https://arxiv.org/abs/2612.02742">Towards Self-Supervised, Generalizable and Decomposable 4D Driving Scene Reconstruction</a></div>
+      <div class="badges"><span class="badge"></span></div>
+      <p class="intro">📝 公告类型：新摘要：从多模态感官观测中重建高保真且可控的数字孪生是物理人工智能应用中的一个基本问题。虽然现有的逐场景优化方法</p>
+      <div class="card-foot"><span></span><a class="cta" href="https://arxiv.org/abs/2612.02742">查看论文 →</a></div>
+    </article>
+    <article class="card">
+      <div class="card-head"><a class="name" href="https://arxiv.org/abs/2612.02745">What, Where, and How: Understanding and Unlearning Visual Features in Diffusion Models</a></div>
+      <div class="badges"><span class="badge"></span></div>
+      <p class="intro">📝 公告类型：新摘要：概念遗忘旨在从预训练的扩散模型中抹去不需要的知识，同时保留其生成能力。虽然现有方法的目标是完全的语义概念</p>
+      <div class="card-foot"><span></span><a class="cta" href="https://arxiv.org/abs/2612.02745">查看论文 →</a></div>
+    </article>
+    <article class="card">
+      <div class="card-head"><a class="name" href="https://arxiv.org/abs/2612.02770">EvidenceTree: An Auditable Confirmation Harness for Adaptive Scientific Agents</a></div>
+      <div class="badges"><span class="badge"></span></div>
+      <p class="intro">📝 公告类型：新摘要：自主发现系统会选择实验并修订假设，因此很难判断某项主张是否基于影响其形成的证据进行了检验。虽然电子流程允许</p>
+      <div class="card-foot"><span></span><a class="cta" href="https://arxiv.org/abs/2612.02770">查看论文 →</a></div>
+    </article>
+    <article class="card">
+      <div class="card-head"><a class="name" href="https://arxiv.org/abs/2612.02787">Frozen Vision-Language Models for Low-SWaP Spacecraft Inspection</a></div>
+      <div class="badges"><span class="badge"></span></div>
+      <p class="intro">📝 公告类型：新摘要：视觉-语言模型使文本提示能够在航天器发射后指定新的检查目标，但会给有限的机载尺寸、重量和功率预算带来压力。本研究评估了 Segment Anything</p>
+      <div class="card-foot"><span></span><a class="cta" href="https://arxiv.org/abs/2612.02787">查看论文 →</a></div>
+    </article>
+    <article class="card">
+      <div class="card-head"><a class="name" href="https://arxiv.org/abs/2612.02810">Track-It: An Open-Source Toolkit for Synchronized Multimodal Data Collection, Annotation, and Face Anonymization</a></div>
+      <div class="badges"><span class="badge"></span></div>
+      <p class="intro">📝 公告类型：新摘要：本研究成果介绍了Track-It，这是一个用于构建高品质多模态人类活动识别（HAR）数据集的开源工具包。与以往的研究不同，以往的研究大多只发布收集到的数据，</p>
+      <div class="card-foot"><span></span><a class="cta" href="https://arxiv.org/abs/2612.02810">查看论文 →</a></div>
+    </article>
+    <article class="card">
+      <div class="card-head"><a class="name" href="https://arxiv.org/abs/2612.02818">Too Many Digits? A Test of False Precision in Language-Model Calculations</a></div>
+      <div class="badges"><span class="badge"></span></div>
+      <p class="intro">📝 公告类型：新摘要：一个计算在数值上可能是正确的，但仍可能报告的位数多于其测量输入所能支持的位数。我们对来自六个任务族的180个计算进行了这种虚假精度的测试。三种语言</p>
+      <div class="card-foot"><span></span><a class="cta" href="https://arxiv.org/abs/2612.02818">查看论文 →</a></div>
+    </article>
+    <article class="card">
+      <div class="card-head"><a class="name" href="https://arxiv.org/abs/2612.02821">DR Tulu 2: Scaling Simulated Environments for Deep Research Agents</a></div>
+      <div class="badges"><span class="badge"></span></div>
+      <p class="intro">📝 公告类型：新摘要：针对深度研究智能体的长周期强化学习 (RL) 难以扩展。重复的实时网页搜索 API 调用使长时间的 rollout 变得缓慢且成本高昂，并且合成逼真的……</p>
+      <div class="card-foot"><span></span><a class="cta" href="https://arxiv.org/abs/2612.02821">查看论文 →</a></div>
+    </article>
+    <article class="card">
+      <div class="card-head"><a class="name" href="https://arxiv.org/abs/2612.02831">3D reconstruction and phenotyping of plants in field conditions using drone-based and 360-degree panoramic imaging</a></div>
+      <div class="badges"><span class="badge"></span></div>
+      <p class="intro">📝 公告类型：新摘要：神经 3D 重建方法通常是通过渲染图像的质量而非重建几何形状的质量进行比较，而植物性状正是通过重建几何形状来测量的。P</p>
+      <div class="card-foot"><span></span><a class="cta" href="https://arxiv.org/abs/2612.02831">查看论文 →</a></div>
+    </article>
+    <article class="card">
+      <div class="card-head"><a class="name" href="https://arxiv.org/abs/2612.02850">Nemotron 3.5 Embed and Rerank: Open State-of-the-Art Models for Multimodal and Multilingual Retrieval</a></div>
+      <div class="badges"><span class="badge"></span></div>
+      <p class="intro">📝 公告类型：新发布摘要：我们隆重推出Nemotron 3 Embed以及Nemotron 3.5 Embed和Rerank系列开源权重检索模型，该系列涵盖多语言文本检索、视觉文档检索和重排功能。该系列</p>
+      <div class="card-foot"><span></span><a class="cta" href="https://arxiv.org/abs/2612.02850">查看论文 →</a></div>
+    </article>
+    </div></section>
+</div></body></html>
