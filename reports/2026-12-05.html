@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>每日技术雷达 · 2026-12-05</title>
+<style>
+  :root { --bg:#f4f6fb; --card:#fff; --ink:#1f2430; --sub:#6b7280; --line:#e7eaf2;
+           --accent:#4f6ef7; --accent-soft:#eef1ff; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink);
+         font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif; line-height:1.6; }
+  .wrap { max-width:1080px; margin:0 auto; padding:28px 18px 60px; }
+  header { background:linear-gradient(135deg,#4f6ef7,#7a5cf0); color:#fff;
+            border-radius:18px; padding:26px 28px; margin-bottom:22px; }
+  header h1 { margin:0 0 6px; font-size:22px; }
+  header p { margin:0; opacity:.9; font-size:14px; }
+  h2 { font-size:17px; margin:26px 0 12px; padding-left:10px; border-left:4px solid var(--accent); }
+  .grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(310px,1fr)); gap:14px; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:14px;
+           padding:16px; display:flex; flex-direction:column; gap:10px; }
+  .card:hover { box-shadow:0 6px 20px rgba(79,110,247,.12); }
+  .card-head { display:flex; justify-content:space-between; gap:8px; align-items:flex-start; }
+  .name { font-weight:700; font-size:15px; color:var(--ink); text-decoration:none; word-break:break-all; }
+  .name:hover { color:var(--accent); }
+  .new { font-size:13px; }
+  .badges { display:flex; flex-wrap:wrap; gap:6px; }
+  .badge { font-size:12px; color:var(--sub); background:var(--bg); border-radius:999px; padding:3px 10px; }
+  .badge.lang { color:var(--accent); background:var(--accent-soft); }
+  .intro { margin:0; font-size:14px; color:#333845; flex:1; }
+  .card-foot { display:flex; justify-content:space-between; align-items:center; }
+  .cta { font-size:13px; color:var(--accent); text-decoration:none; font-weight:600; }
+</style>
+</head>
+<body><div class="wrap">
+  <header><h1>📡 每日技术雷达</h1>
+  <p>2026-12-05 · 无人机巡检 / 电力视觉缺陷检测 / AI 编程 / AI 应用 / Agent / RAG / LLM 模型与推理 / Skills / MCP / 提示词生态 / 本体 / 知识图谱 / 语义网 · 每日自动更新</p></header>
+  
+    <section><h2>一、GitHub 新星库（近 7 天新建）</h2><div class="grid">
+    <article class="card">
+      <div class="card-head"><a class="name" href="https://github.com/dongtl/hivescope-agent">dongtl/hivescope-agent</a></div>
+      <div class="badges">
+        <span class="badge">⭐ 50</span>
+        <span class="badge">🍴 0</span>
+        <span class="badge lang">JavaScript</span>
+      </div>
+      <p class="intro">📝 A general-purpose AI agent framework built on a hive architecture, enabling hierarchical teams, cross-team collaboration, and human-in-the-loop workflows across diverse scenarios. | 基于蜂巢架构的通用 AI Agent 协作框架，支持分层组织、团队自治、跨组协作与人机协同，适用于软件研发、研究分析和业务自动化等多种场景。</p>
+      <div class="card-foot"><span></span><a class="cta" href="https://github.com/dongtl/hivescope-agent">访问仓库 →</a></div>
+    </article>
+    <article class="card">
+      <div class="card-head"><a class="name" href="https://github.com/zellige-ai/basinkv">zellige-ai/basinkv</a></div>
+      <div class="badges">
+        <span class="badge">⭐ 199</span>
+        <span class="badge">🍴 15</span>
+        <span class="badge lang">Python</span>
+      </div>
+      <p class="intro">📝 Bounded-VRAM sparse KV-cache serving for llama.cpp, SGLang, and vLLM V1</p>
+      <div class="card-foot"><span></span><a class="cta" href="https://github.com/zellige-ai/basinkv">访问仓库 →</a></div>
+    </article>
+    <article class="card">
+      <div class="card-head"><a class="name" href="https://github.com/tobi/dgx-station-autoresearch">tobi/dgx-station-autoresearch</a></div>
+      <div class="badges">
+        <span class="badge">⭐ 184</span>
+        <span class="badge">🍴 20</span>
+        <span class="badge lang">Rust</span>
+      </div>
+      <p class="intro">📝 Autoresearched Rust + SM103 CUDA LLM inference engine for NVIDIA DGX Station GB300</p>
+      <div class="card-foot"><span></span><a class="cta" href="https://github.com/tobi/dgx-station-autoresearch">访问仓库 →</a></div>
+    </article>
+    <article class="card">
+      <div class="card-head"><a class="name" href="https://github.com/Morrowmake/fitq">Morrowmake/fitq</a></div>
+      <div class="badges">
+        <span class="badge">⭐ 37</span>
+        <span class="badge">🍴 0</span>
+        <span class="badge lang">Python</span>
+      </div>
+      <p class="intro">📝 FITQ (Fewest-Instruction Trellis Quantization) — open format specification, C99/Python reference decoders, and conformance vectors</p>
+      <div class="card-foot"><span></span><a class="cta" href="https://github.com/Morrowmake/fitq">访问仓库 →</a></div>
+    </article>
+    <article class="card">
+      <div class="card-head"><a class="name" href="https://github.com/anandapurva55/antimicrobial-stewardship-causal-inference-llm-agent-benchmark">anandapurva55/antimicrobial-stewardship-causal-inference-llm-agent-benchmark</a></div>
+      <div class="badges">
+        <span class="badge">⭐ 24</span>
+        <span class="badge">🍴 2</span>
+        <span class="badge lang">Python</span>
+      </div>
+      <p class="intro">📝 Benchmark for LLM agents on causal inference for antimicrobial stewardship programs: survival analysis, staggered difference-in-differences, heterogeneous treatment effects and mixed models on synthetic hospital data with known ground truth. Six Gemini models compared.</p>
+      <div class="card-foot"><span></span><a class="cta" href="https://github.com/anandapurva55/antimicrobial-stewardship-causal-inference-llm-agent-benchmark">访问仓库 →</a></div>
+    </article>
+    <article class="card">
+      <div class="card-head"><a class="name" href="https://github.com/sfumato-ai/seppia">sfumato-ai/seppia</a></div>
+      <div class="badges">
+        <span class="badge">⭐ 24</span>
+        <span class="badge">🍴 3</span>
+        <span class="badge lang">C++</span>
+      </div>
+      <p class="intro">📝 Bare-metal C++20/CUDA LLM inference for Qwen4-35B-A3B &amp; Inkling-2-Mini — 568 tok/s DFlash2, 1M native context + CUDA W4A8 vision on one 24 GiB GPU, zero Python</p>
+      <div class="card-foot"><span></span><a class="cta" href="https://github.com/sfumato-ai/seppia">访问仓库 →</a></div>
+    </article>
+    <article class="card">
+      <div class="card-head"><a class="name" href="https://github.com/XTxiaoting14332/gemini-agent-mcp">XTxiaoting14332/gemini-agent-mcp</a></div>
+      <div class="badges">
+        <span class="badge">⭐ 39</span>
+        <span class="badge">🍴 7</span>
+        <span class="badge lang">TypeScript</span>
+      </div>
+      <p class="intro">📝 A remote MCP (Model Context Protocol) agent harness that lets Gemini Web or CLI clients inspect workspaces, read and edit files, track diffs, and execute shell commands on local machines behind NAT via a lightweight gateway and Go client binary.</p>
+      <div class="card-foot"><span></span><a class="cta" href="https://github.com/XTxiaoting14332/gemini-agent-mcp">访问仓库 →</a></div>
+    </article>
+    <article class="card">
+      <div class="card-head"><a class="name" href="https://github.com/Agnckaqhe2005/MCP-Server-Aster-DEX">Agnckaqhe2005/MCP-Server-Aster-DEX</a></div>
+      <div class="badges">
+        <span class="badge">⭐ 27</span>
+        <span class="badge">🍴 6</span>
+        <span class="badge lang">Python</span>
+      </div>
+      <p class="intro">📝 MCP server for Lighter — a Model Context Protocol server that lets Claude, Cursor and Cline query Lighter (lighter.xyz) volume, points, rank and airdrop eligibility in natural language. Read-only — public endpoints only, no keys. Unofficial community project, not affiliated with Lighter.</p>
+      <div class="card-foot"><span></span><a class="cta" href="https://github.com/Agnckaqhe2005/MCP-Server-Aster-DEX">访问仓库 →</a></div>
+    </article>
+    </div></section>
+    <section><h2>二、GitHub 活跃热库（24h 内更新）</h2><div class="grid">
+    <article class="card">
+      <div class="card-head"><a class="name" href="https://github.com/morluto/rea">morluto/rea</a></div>
+      <div class="badges">
+        <span class="badge">⭐ 489.8k</span>
+        <span class="badge">🍴 118.4k</span>
+        <span class="badge lang">TypeScript</span>
+      </div>
+      <p class="intro">📝 Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/GkcryMnJDM</p>
+      <div class="card-foot"><span></span><a class="cta" href="https://github.com/morluto/rea">访问仓库 →</a></div>
+    </article>
+    <article class="card">
+      <div class="card-head"><a class="name" href="https://github.com/NousResearch/hermes-agent">NousResearch/hermes-agent</a></div>
+      <div class="badges">
+        <span class="badge">⭐ 268.4k</span>
+        <span class="badge">🍴 61.2k</span>
+        <span class="badge lang">Python</span>
+      </div>
+      <p class="intro">📝 The agent that grows with you</p>
+      <div class="card-foot"><span></span><a class="cta" href="https://github.com/NousResearch/hermes-agent">访问仓库 →</a></div>
+    </article>
+    <article class="card">
+      <div class="card-head"><a class="name" href="https://github.com/anomalyco/opencode">anomalyco/opencode</a></div>
+      <div class="badges">
+        <span class="badge">⭐ 231.1k</span>
+        <span class="badge">🍴 31.6k</span>
+        <span class="badge lang">TypeScript</span>
+      </div>
+      <p class="intro">📝 The open source coding agent.</p>
+      <div class="card-foot"><span></span><a class="cta" href="https://github.com/anomalyco/opencode">访问仓库 →</a></div>
+    </article>
+    <article class="card">
+      <div class="card-head"><a class="name" href="https://github.com/firecrawl/firecrawl">firecrawl/firecrawl</a></div>
+      <div class="badges">
+        <span class="badge">⭐ 216.9k</span>
+        <span class="badge">🍴 11.6k</span>
+        <span class="badge lang">TypeScript</span>
+      </div>
+      <p class="intro">📝 Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.</p>
+      <div class="card-foot"><span></span><a class="cta" href="https://github.com/firecrawl/firecrawl">访问仓库 →</a></div>
+    </article>
+    <article class="card">
+      <div class="card-head"><a class="name" href="https://github.com/n8n-io/n8n">n8n-io/n8n</a></div>
+      <div class="badges">
+        <span class="badge">⭐ 213.1k</span>
+        <span class="badge">🍴 61.8k</span>
+        <span class="badge lang">TypeScript</span>
+      </div>
+      <p class="intro">📝 Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.</p>
+      <div class="card-foot"><span></span><a class="cta" href="https://github.com/n8n-io/n8n">访问仓库 →</a></div>
+    </article>
+    <article class="card">
+      <div class="card-head"><a class="name" href="https://github.com/ollama/ollama">ollama/ollama</a></div>
+      <div class="badges">
+        <span class="badge">⭐ 189.2k</span>
+        <span class="badge">🍴 19.4k</span>
+        <span class="badge lang">Go</span>
+      </div>
+      <p class="intro">📝 Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.</p>
+      <div class="card-foot"><span></span><a class="cta" href="https://github.com/ollama/ollama">访问仓库 →</a></div>
+    </article>
+    <article class="card">
+      <div class="card-head"><a class="name" href="https://github.com/Significant-Gravitas/AutoGPT">Significant-Gravitas/AutoGPT</a></div>
+      <div class="badges">
+        <span class="badge">⭐ 188.3k</span>
+        <span class="badge">🍴 45.8k</span>
+        <span class="badge lang">Python</span>
+      </div>
+      <p class="intro">📝 AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.</p>
+      <div class="card-foot"><span></span><a class="cta" href="https://github.com/Significant-Gravitas/AutoGPT">访问仓库 →</a></div>
+    </article>
+    <article class="card">
+      <div class="card-head"><a class="name" href="https://github.com/langgenius/dify">langgenius/dify</a></div>
+      <div class="badges">
+        <span class="badge">⭐ 162.4k</span>
+        <span class="badge">🍴 25.7k</span>
+        <span class="badge lang">Python</span>
+      </div>
+      <p class="intro">📝 Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.</p>
+      <div class="card-foot"><span></span><a class="cta" href="https://github.com/langgenius/dify">访问仓库 →</a></div>
+    </article>
+    </div></section>
+    <section><h2>三、Hugging Face 论文日榜</h2><div class="grid">
+    <article class="card">
+      <div class="card-head"><a class="name" href="https://huggingface.co/papers/2612.02442">Freehand: The Bitter Lesson Comes to Agent Harnesses</a></div>
+      <div class="badges"><span class="badge">👍179</span></div>
+      <p class="intro">📝 The Bitter Lesson holds that knowledge we build into AI systems helps at first and is eventually outgrown by general methods. We show that this lesson has now come to agent harnesses. Mainstream harnesses decide a great</p>
+      <div class="card-foot"><span></span><a class="cta" href="https://huggingface.co/papers/2612.02442">查看论文 →</a></div>
+    </article>
+    <article class="card">
+      <div class="card-head"><a class="name" href="https://huggingface.co/papers/2407.16741">OpenDevin: An Open Platform for AI Software Developers as Generalist
+  Agents</a></div>
+      <div class="badges"><span class="badge">👍88</span></div>
+      <p class="intro">📝 Software is one of the most powerful tools that we humans have at our disposal; it allows a skilled programmer to interact with the world in complex and profound ways. At the same time, thanks to improvements in large la</p>
+      <div class="card-foot"><span></span><a class="cta" href="https://huggingface.co/papers/2407.16741">查看论文 →</a></div>
+    </article>
+    <article class="card">
+      <div class="card-head"><a class="name" href="https://huggingface.co/papers/2611.38151">VideoRSI: Verifiable Self-Improvement for Code-to-Video Generation</a></div>
+      <div class="badges"><span class="badge">👍56</span></div>
+      <p class="intro">📝 Executable environments let coding agents improve themselves; the key is reliable program verification. In code-to-video generation, an LLM director writes a 3D scene program that a video model renders realistically. Cou</p>
+      <div class="card-foot"><span></span><a class="cta" href="https://huggingface.co/papers/2611.38151">查看论文 →</a></div>
+    </article>
+    <article class="card">
+      <div class="card-head"><a class="name" href="https://huggingface.co/papers/2412.20138">TradingAgents: Multi-Agents LLM Financial Trading Framework</a></div>
+      <div class="badges"><span class="badge">👍175</span></div>
+      <p class="intro">📝 Significant progress has been made in automated problem-solving using societies of agents powered by large language models (LLMs). In finance, efforts have largely focused on single-agent systems handling specific tasks</p>
+      <div class="card-foot"><span></span><a class="cta" href="https://huggingface.co/papers/2412.20138">查看论文 →</a></div>
+    </article>
+    <article class="card">
+      <div class="card-head"><a class="name" href="https://huggingface.co/papers/2605.03042">ARIS: Autonomous Research via Adversarial Multi-Agent Collaboration</a></div>
+      <div class="badges"><span class="badge">👍161</span></div>
+      <p class="intro">📝 This report describes ARIS (Auto-Research-in-sleep), an open-source research harness for autonomous research, including its architecture, assurance mechanisms, and early deployment experience. The performance of agent sy</p>
+      <div class="card-foot"><span></span><a class="cta" href="https://huggingface.co/papers/2605.03042">查看论文 →</a></div>
+    </article>
+    <article class="card">
+      <div class="card-head"><a class="name" href="https://huggingface.co/papers/2606.23050">Unlimited OCR Works</a></div>
+      <div class="badges"><span class="badge">👍113</span></div>
+      <p class="intro">📝 Recently, end-to-end OCR models, exemplified by DeepSeek OCR, have once again thrust OCR into the spotlight. A widely held view is that employing a large language model (LLM) as the decoder allows the model to leverage t</p>
+      <div class="card-foot"><span></span><a class="cta" href="https://huggingface.co/papers/2606.23050">查看论文 →</a></div>
+    </article>
+    <article class="card">
+      <div class="card-head"><a class="name" href="https://huggingface.co/papers/2509.22186">MinerU2.5: A Decoupled Vision-Language Model for Efficient
+  High-Resolution Document Parsing</a></div>
+      <div class="badges"><span class="badge">👍184</span></div>
+      <p class="intro">📝 We introduce MinerU2.5, a 1.2B-parameter document parsing vision-language model that achieves state-of-the-art recognition accuracy while maintaining exceptional computational efficiency. Our approach employs a coarse-to</p>
+      <div class="card-foot"><span></span><a class="cta" href="https://huggingface.co/papers/2509.22186">查看论文 →</a></div>
+    </article>
+    <article class="card">
+      <div class="card-head"><a class="name" href="https://huggingface.co/papers/2603.16790">InCoder-32B: Code Foundation Model for Industrial Scenarios</a></div>
+      <div class="badges"><span class="badge">👍172</span></div>
+      <p class="intro">📝 Recent code large language models have achieved remarkable progress on general programming tasks. Nevertheless, their performance degrades significantly in industrial scenarios that require reasoning about hardware seman</p>
+      <div class="card-foot"><span></span><a class="cta" href="https://huggingface.co/papers/2603.16790">查看论文 →</a></div>
+    </article>
+    <article class="card">
+      <div class="card-head"><a class="name" href="https://huggingface.co/papers/2610.22471">Has GPT-6-Astra Achieved Embodied Intelligence?</a></div>
+      <div class="badges"><span class="badge">👍133</span></div>
+      <p class="intro">📝 GPT-6-Astra demonstrates a level of competence in robotic manipulation and navigation that challenges the conventional paradigm of building specialized models for individual tasks and embodiments. In this report, we ask</p>
+      <div class="card-foot"><span></span><a class="cta" href="https://huggingface.co/papers/2610.22471">查看论文 →</a></div>
+    </article>
+    <article class="card">
+      <div class="card-head"><a class="name" href="https://huggingface.co/papers/2612.02018">PrevisWorld: Benchmarking Agentic Video Creation through Multi-Level 3D Previsualization</a></div>
+      <div class="badges"><span class="badge">👍43</span></div>
+      <p class="intro">📝 Modern video generators produce photorealistic imagery, but often struggle to maintain physical plausibility or follow precise directorial instructions for scene layout, trajectories, interactions, and camera staging. Ag</p>
+      <div class="card-foot"><span></span><a class="cta" href="https://huggingface.co/papers/2612.02018">查看论文 →</a></div>
+    </article>
+    </div></section>
+</div></body></html>
