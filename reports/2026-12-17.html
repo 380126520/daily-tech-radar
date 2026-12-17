@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>每日技术雷达 · 2026-12-17</title>
+<style>
+  :root { --bg:#f4f6fb; --card:#fff; --ink:#1f2430; --sub:#6b7280; --line:#e7eaf2;
+           --accent:#4f6ef7; --accent-soft:#eef1ff; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink);
+         font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif; line-height:1.6; }
+  .wrap { max-width:1080px; margin:0 auto; padding:28px 18px 60px; }
+  header { background:linear-gradient(135deg,#4f6ef7,#7a5cf0); color:#fff;
+            border-radius:18px; padding:26px 28px; margin-bottom:22px; }
+  header h1 { margin:0 0 6px; font-size:22px; }
+  header p { margin:0; opacity:.9; font-size:14px; }
+  h2 { font-size:17px; margin:26px 0 12px; padding-left:10px; border-left:4px solid var(--accent); }
+  .grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(310px,1fr)); gap:14px; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:14px;
+           padding:16px; display:flex; flex-direction:column; gap:10px; }
+  .card:hover { box-shadow:0 6px 20px rgba(79,110,247,.12); }
+  .card-head { display:flex; justify-content:space-between; gap:8px; align-items:flex-start; }
+  .name { font-weight:700; font-size:15px; color:var(--ink); text-decoration:none; word-break:break-all; }
+  .name:hover { color:var(--accent); }
+  .new { font-size:13px; }
+  .badges { display:flex; flex-wrap:wrap; gap:6px; }
+  .badge { font-size:12px; color:var(--sub); background:var(--bg); border-radius:999px; padding:3px 10px; }
+  .badge.lang { color:var(--accent); background:var(--accent-soft); }
+  .intro { margin:0; font-size:14px; color:#333845; flex:1; }
+  .card-foot { display:flex; justify-content:space-between; align-items:center; }
+  .cta { font-size:13px; color:var(--accent); text-decoration:none; font-weight:600; }
+</style>
+</head>
+<body><div class="wrap">
+  <header><h1>📡 每日技术雷达</h1>
+  <p>2026-12-17 · 无人机巡检 / 电力视觉缺陷检测 / AI 编程 / AI 应用 / Agent / RAG / LLM 模型与推理 / Skills / MCP / 提示词生态 / 本体 / 知识图谱 / 语义网 · 每日自动更新</p></header>
+  
+    <section><h2>一、GitHub 新星库（近 7 天新建）</h2><div class="grid">
+    <article class="card">
+      <div class="card-head"><a class="name" href="https://github.com/huistudio8445/dji-terra">huistudio8445/dji-terra</a></div>
+      <div class="badges">
+        <span class="badge">⭐ 172</span>
+        <span class="badge">🍴 0</span>
+        <span class="badge lang">Rust</span>
+      </div>
+      <p class="intro">📝 DJI Terra is drone mapping software that turns flight images into 2D maps and 3D models for surveying and inspection work on Windows.</p>
+      <div class="card-foot"><span></span><a class="cta" href="https://github.com/huistudio8445/dji-terra">访问仓库 →</a></div>
+    </article>
+    <article class="card">
+      <div class="card-head"><a class="name" href="https://github.com/garcia-kai/coge">garcia-kai/coge</a></div>
+      <div class="badges">
+        <span class="badge">⭐ 174</span>
+        <span class="badge">🍴 0</span>
+        <span class="badge lang">Rust</span>
+      </div>
+      <p class="intro">📝 For developers who want a private AI coding assistant, Coge is a Windows app that runs local models and answers questions about your own codebase.</p>
+      <div class="card-foot"><span></span><a class="cta" href="https://github.com/garcia-kai/coge">访问仓库 →</a></div>
+    </article>
+    <article class="card">
+      <div class="card-head"><a class="name" href="https://github.com/altiulian4-bit/coregold-usdt-vcc-newtwen-microcontroller-edge-ai-developer-tooling-guide">altiulian4-bit/coregold-usdt-vcc-newtwen-microcontroller-edge-ai-developer-tooling-guide</a></div>
+      <div class="badges">
+        <span class="badge">⭐ 50</span>
+        <span class="badge">🍴 0</span>
+        <span class="badge lang">—</span>
+      </div>
+      <p class="intro">📝 AI infrastructure startup Newtwen is bringing physical AI directly inside microcontrollers for edge inference—discover how embedded engineers and IoT builders manage AI coding assistants, cloud brokers, and international dev-board orders with CoreGold.</p>
+      <div class="card-foot"><span></span><a class="cta" href="https://github.com/altiulian4-bit/coregold-usdt-vcc-newtwen-microcontroller-edge-ai-developer-tooling-guide">访问仓库 →</a></div>
+    </article>
+    <article class="card">
+      <div class="card-head"><a class="name" href="https://github.com/zach0028/oxil">zach0028/oxil</a></div>
+      <div class="badges">
+        <span class="badge">⭐ 63</span>
+        <span class="badge">🍴 3</span>
+        <span class="badge lang">Rust</span>
+      </div>
+      <p class="intro">📝 Low-level Rust and custom Metal LLM/VLM inference engine for Apple Silicon.</p>
+      <div class="card-foot"><span></span><a class="cta" href="https://github.com/zach0028/oxil">访问仓库 →</a></div>
+    </article>
+    <article class="card">
+      <div class="card-head"><a class="name" href="https://github.com/itsthecsguy/loopy">itsthecsguy/loopy</a></div>
+      <div class="badges">
+        <span class="badge">⭐ 40</span>
+        <span class="badge">🍴 6</span>
+        <span class="badge lang">Rust</span>
+      </div>
+      <p class="intro">📝 Self-hosted LLM inference engine in Rust, CUDA, and Metal</p>
+      <div class="card-foot"><span></span><a class="cta" href="https://github.com/itsthecsguy/loopy">访问仓库 →</a></div>
+    </article>
+    <article class="card">
+      <div class="card-head"><a class="name" href="https://github.com/h9-tec/llm-application-system-design">h9-tec/llm-application-system-design</a></div>
+      <div class="badges">
+        <span class="badge">⭐ 84</span>
+        <span class="badge">🍴 8</span>
+        <span class="badge lang">—</span>
+      </div>
+      <p class="intro">📝 An engineering field guide to building reliable LLM applications: inference, context, retrieval, tools, workflows, agents, evaluation, and operations.</p>
+      <div class="card-foot"><span></span><a class="cta" href="https://github.com/h9-tec/llm-application-system-design">访问仓库 →</a></div>
+    </article>
+    <article class="card">
+      <div class="card-head"><a class="name" href="https://github.com/Realfromburst/multiple-search-engine-mcp">Realfromburst/multiple-search-engine-mcp</a></div>
+      <div class="badges">
+        <span class="badge">⭐ 22</span>
+        <span class="badge">🍴 0</span>
+        <span class="badge lang">Python</span>
+      </div>
+      <p class="intro">📝 Multiple Search Engine MCP is a Model Context Protocol server that unifies queries across multiple web search providers, such as Google, Tavily, DuckDuckGo, and Brave, with automatic fallback. AI developers and automation engineers use it to standardize search outputs and maximize free API quotas across workflows.</p>
+      <div class="card-foot"><span></span><a class="cta" href="https://github.com/Realfromburst/multiple-search-engine-mcp">访问仓库 →</a></div>
+    </article>
+    </div></section>
+    <section><h2>二、GitHub 活跃热库（24h 内更新）</h2><div class="grid">
+    <article class="card">
+      <div class="card-head"><a class="name" href="https://github.com/morluto/rea">morluto/rea</a></div>
+      <div class="badges">
+        <span class="badge">⭐ 502.1k</span>
+        <span class="badge">🍴 120.3k</span>
+        <span class="badge lang">TypeScript</span>
+      </div>
+      <p class="intro">📝 Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools</p>
+      <div class="card-foot"><span></span><a class="cta" href="https://github.com/morluto/rea">访问仓库 →</a></div>
+    </article>
+    <article class="card">
+      <div class="card-head"><a class="name" href="https://github.com/NousResearch/hermes-agent">NousResearch/hermes-agent</a></div>
+      <div class="badges">
+        <span class="badge">⭐ 273.6k</span>
+        <span class="badge">🍴 62.4k</span>
+        <span class="badge lang">Python</span>
+      </div>
+      <p class="intro">📝 The agent that grows with you</p>
+      <div class="card-foot"><span></span><a class="cta" href="https://github.com/NousResearch/hermes-agent">访问仓库 →</a></div>
+    </article>
+    <article class="card">
+      <div class="card-head"><a class="name" href="https://github.com/anomalyco/opencode">anomalyco/opencode</a></div>
+      <div class="badges">
+        <span class="badge">⭐ 233.6k</span>
+        <span class="badge">🍴 32.1k</span>
+        <span class="badge lang">Rust</span>
+      </div>
+      <p class="intro">📝 The open source coding agent.</p>
+      <div class="card-foot"><span></span><a class="cta" href="https://github.com/anomalyco/opencode">访问仓库 →</a></div>
+    </article>
+    <article class="card">
+      <div class="card-head"><a class="name" href="https://github.com/firecrawl/firecrawl">firecrawl/firecrawl</a></div>
+      <div class="badges">
+        <span class="badge">⭐ 221.2k</span>
+        <span class="badge">🍴 11.6k</span>
+        <span class="badge lang">TypeScript</span>
+      </div>
+      <p class="intro">📝 Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.</p>
+      <div class="card-foot"><span></span><a class="cta" href="https://github.com/firecrawl/firecrawl">访问仓库 →</a></div>
+    </article>
+    <article class="card">
+      <div class="card-head"><a class="name" href="https://github.com/n8n-io/n8n">n8n-io/n8n</a></div>
+      <div class="badges">
+        <span class="badge">⭐ 214.4k</span>
+        <span class="badge">🍴 61.9k</span>
+        <span class="badge lang">TypeScript</span>
+      </div>
+      <p class="intro">📝 Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.</p>
+      <div class="card-foot"><span></span><a class="cta" href="https://github.com/n8n-io/n8n">访问仓库 →</a></div>
+    </article>
+    <article class="card">
+      <div class="card-head"><a class="name" href="https://github.com/ultraworkers/claw-code">ultraworkers/claw-code</a></div>
+      <div class="badges">
+        <span class="badge">⭐ 194.4k</span>
+        <span class="badge">🍴 106.7k</span>
+        <span class="badge lang">Rust</span>
+      </div>
+      <p class="intro">📝 An agent-managed museum exhibit, built in Rust with Gajae-Code / LazyCodex — developed and maintained with no human intervention.</p>
+      <div class="card-foot"><span></span><a class="cta" href="https://github.com/ultraworkers/claw-code">访问仓库 →</a></div>
+    </article>
+    <article class="card">
+      <div class="card-head"><a class="name" href="https://github.com/ollama/ollama">ollama/ollama</a></div>
+      <div class="badges">
+        <span class="badge">⭐ 190.4k</span>
+        <span class="badge">🍴 19.7k</span>
+        <span class="badge lang">Go</span>
+      </div>
+      <p class="intro">📝 Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.</p>
+      <div class="card-foot"><span></span><a class="cta" href="https://github.com/ollama/ollama">访问仓库 →</a></div>
+    </article>
+    <article class="card">
+      <div class="card-head"><a class="name" href="https://github.com/stablyai/orca">stablyai/orca</a></div>
+      <div class="badges">
+        <span class="badge">⭐ 189.7k</span>
+        <span class="badge">🍴 12.2k</span>
+        <span class="badge lang">TypeScript</span>
+      </div>
+      <p class="intro">📝 Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.</p>
+      <div class="card-foot"><span></span><a class="cta" href="https://github.com/stablyai/orca">访问仓库 →</a></div>
+    </article>
+    </div></section>
+    <section><h2>三、Hugging Face 论文日榜</h2><div class="grid">
+    <article class="card">
+      <div class="card-head"><a class="name" href="https://huggingface.co/papers/2606.03748">Ultralytics YOLO26: Unified Real-Time End-to-End Vision Models</a></div>
+      <div class="badges"><span class="badge">👍28</span></div>
+      <p class="intro">📝 Real-time vision demands models that are accurate, efficient, and simple to deploy across diverse hardware. The YOLO family has become widely deployed for this reason, yet most YOLO detectors still rely on non-maximum su</p>
+      <div class="card-foot"><span></span><a class="cta" href="https://huggingface.co/papers/2606.03748">查看论文 →</a></div>
+    </article>
+    <article class="card">
+      <div class="card-head"><a class="name" href="https://huggingface.co/papers/2612.02442">Freehand: The Bitter Lesson Comes to Agent Harnesses</a></div>
+      <div class="badges"><span class="badge">👍123</span></div>
+      <p class="intro">📝 The Bitter Lesson holds that knowledge we build into AI systems helps at first and is eventually outgrown by general methods. We show that this lesson has now come to agent harnesses. Mainstream harnesses decide a great</p>
+      <div class="card-foot"><span></span><a class="cta" href="https://huggingface.co/papers/2612.02442">查看论文 →</a></div>
+    </article>
+    <article class="card">
+      <div class="card-head"><a class="name" href="https://huggingface.co/papers/2612.22396">HiDream Video: Advancing Physical and Causal Intelligence from Native Generation to Agentic, Programmable, and Interactive Worlds</a></div>
+      <div class="badges"><span class="badge">👍117</span></div>
+      <p class="intro">📝 Video-generation intelligence depends not only on visual fidelity, but on faithful physical dynamics and causal consequences. This report introduces a series of HiDream Video models, namely HiDream-O1-Video and HiDream-A</p>
+      <div class="card-foot"><span></span><a class="cta" href="https://huggingface.co/papers/2612.22396">查看论文 →</a></div>
+    </article>
+    <article class="card">
+      <div class="card-head"><a class="name" href="https://huggingface.co/papers/2612.15631">Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation</a></div>
+      <div class="badges"><span class="badge">👍92</span></div>
+      <p class="intro">📝 Language conveys meaning through characters, images and videos capture appearance and motion in pixels, and audio records sound as a waveform. Of these representations, only language has explicit semantics at the level o</p>
+      <div class="card-foot"><span></span><a class="cta" href="https://huggingface.co/papers/2612.15631">查看论文 →</a></div>
+    </article>
+    <article class="card">
+      <div class="card-head"><a class="name" href="https://huggingface.co/papers/2412.20138">TradingAgents: Multi-Agents LLM Financial Trading Framework</a></div>
+      <div class="badges"><span class="badge">👍177</span></div>
+      <p class="intro">📝 Significant progress has been made in automated problem-solving using societies of agents powered by large language models (LLMs). In finance, efforts have largely focused on single-agent systems handling specific tasks</p>
+      <div class="card-foot"><span></span><a class="cta" href="https://huggingface.co/papers/2412.20138">查看论文 →</a></div>
+    </article>
+    <article class="card">
+      <div class="card-head"><a class="name" href="https://huggingface.co/papers/2605.03042">ARIS: Autonomous Research via Adversarial Multi-Agent Collaboration</a></div>
+      <div class="badges"><span class="badge">👍162</span></div>
+      <p class="intro">📝 This report describes ARIS (Auto-Research-in-sleep), an open-source research harness for autonomous research, including its architecture, assurance mechanisms, and early deployment experience. The performance of agent sy</p>
+      <div class="card-foot"><span></span><a class="cta" href="https://huggingface.co/papers/2605.03042">查看论文 →</a></div>
+    </article>
+    <article class="card">
+      <div class="card-head"><a class="name" href="https://huggingface.co/papers/2606.23050">Unlimited OCR Works</a></div>
+      <div class="badges"><span class="badge">👍114</span></div>
+      <p class="intro">📝 Recently, end-to-end OCR models, exemplified by DeepSeek OCR, have once again thrust OCR into the spotlight. A widely held view is that employing a large language model (LLM) as the decoder allows the model to leverage t</p>
+      <div class="card-foot"><span></span><a class="cta" href="https://huggingface.co/papers/2606.23050">查看论文 →</a></div>
+    </article>
+    <article class="card">
+      <div class="card-head"><a class="name" href="https://huggingface.co/papers/2509.22186">MinerU2.5: A Decoupled Vision-Language Model for Efficient
+  High-Resolution Document Parsing</a></div>
+      <div class="badges"><span class="badge">👍184</span></div>
+      <p class="intro">📝 We introduce MinerU2.5, a 1.2B-parameter document parsing vision-language model that achieves state-of-the-art recognition accuracy while maintaining exceptional computational efficiency. Our approach employs a coarse-to</p>
+      <div class="card-foot"><span></span><a class="cta" href="https://huggingface.co/papers/2509.22186">查看论文 →</a></div>
+    </article>
+    <article class="card">
+      <div class="card-head"><a class="name" href="https://huggingface.co/papers/2309.06180">Efficient Memory Management for Large Language Model Serving with
+  PagedAttention</a></div>
+      <div class="badges"><span class="badge">👍83</span></div>
+      <p class="intro">📝 High throughput serving of large language models (LLMs) requires batching sufficiently many requests at a time. However, existing systems struggle because the key-value cache (KV cache) memory for each request is huge an</p>
+      <div class="card-foot"><span></span><a class="cta" href="https://huggingface.co/papers/2309.06180">查看论文 →</a></div>
+    </article>
+    <article class="card">
+      <div class="card-head"><a class="name" href="https://huggingface.co/papers/2310.10688">A decoder-only foundation model for time-series forecasting</a></div>
+      <div class="badges"><span class="badge">👍48</span></div>
+      <p class="intro">📝 Motivated by recent advances in large language models for Natural Language Processing (NLP), we design a time-series foundation model for forecasting whose out-of-the-box zero-shot performance on a variety of public data</p>
+      <div class="card-foot"><span></span><a class="cta" href="https://huggingface.co/papers/2310.10688">查看论文 →</a></div>
+    </article>
+    <article class="card">
+      <div class="card-head"><a class="name" href="https://huggingface.co/papers/2605.23904">SkillOpt: Executive Strategy for Self-Evolving Agent Skills</a></div>
+      <div class="badges"><span class="badge">👍218</span></div>
+      <p class="intro">📝 Agent skills today are hand-crafted, generated one-shot, or evolved through loosely controlled self-revision, none of which behaves like a deep-learning optimizer for the skill, and none of which reliably improves over i</p>
+      <div class="card-foot"><span></span><a class="cta" href="https://huggingface.co/papers/2605.23904">查看论文 →</a></div>
+    </article>
+    <article class="card">
+      <div class="card-head"><a class="name" href="https://huggingface.co/papers/2612.01618">WeGen2: Native Pixel-Space Modeling for Unified Multimodal Creation</a></div>
+      <div class="badges"><span class="badge">👍58</span></div>
+      <p class="intro">📝 We present WeGen2, a native unified foundation model for multimodal creation with text, images, and their involving context. To address complex creation scenarios in practice, we systematically design WeGen2 with flexibl</p>
+      <div class="card-foot"><span></span><a class="cta" href="https://huggingface.co/papers/2612.01618">查看论文 →</a></div>
+    </article>
+    <article class="card">
+      <div class="card-head"><a class="name" href="https://huggingface.co/papers/2501.13956">Zep: A Temporal Knowledge Graph Architecture for Agent Memory</a></div>
+      <div class="badges"><span class="badge">👍19</span></div>
+      <p class="intro">📝 We introduce Zep, a novel memory layer service for AI agents that outperforms the current state-of-the-art system, MemGPT, in the Deep Memory Retrieval (DMR) benchmark. Additionally, Zep excels in more comprehensive and</p>
+      <div class="card-foot"><span></span><a class="cta" href="https://huggingface.co/papers/2501.13956">查看论文 →</a></div>
+    </article>
+    </div></section>
+    <section><h2>四、arXiv 新提交</h2><div class="grid">
+    <article class="card">
+      <div class="card-head"><a class="name" href="https://arxiv.org/abs/2612.25152">RSIGraph: A Recursively Self-Improving Planner for Scalable Graph Reasoning</a></div>
+      <div class="badges"><span class="badge"></span></div>
+      <p class="intro">📝 Announce Type: new Abstract: Large language models (LLMs) have demonstrated strong capabilities in mathematical reasoning, yet graph algorithmic tasks remain challenging, particularly as graph size and topological comple</p>
+      <div class="card-foot"><span></span><a class="cta" href="https://arxiv.org/abs/2612.25152">查看论文 →</a></div>
+    </article>
+    <article class="card">
+      <div class="card-head"><a class="name" href="https://arxiv.org/abs/2612.25160">Calibrating Agentic LLMs for Clinical Prediction</a></div>
+      <div class="badges"><span class="badge"></span></div>
+      <p class="intro">📝 Announce Type: new Abstract: Agentic Large Language Models (LLMs) show great promise in clinical prediction using real-world clinical data. While recent studies have primarily examined their discrimination performance, t</p>
+      <div class="card-foot"><span></span><a class="cta" href="https://arxiv.org/abs/2612.25160">查看论文 →</a></div>
+    </article>
+    <article class="card">
+      <div class="card-head"><a class="name" href="https://arxiv.org/abs/2612.25164">Toward Low-Altitude Electromagnetic Embodied Intelligence:An Ultra-Broad-Spectrum World Action Modeling Framework</a></div>
+      <div class="badges"><span class="badge"></span></div>
+      <p class="intro">📝 Announce Type: new Abstract: Emerging low-altitude demands are driving networks from connectivity infrastructure toward task-oriented embodied intelligent systems. As heterogeneous electromagnetic capabilities converge o</p>
+      <div class="card-foot"><span></span><a class="cta" href="https://arxiv.org/abs/2612.25164">查看论文 →</a></div>
+    </article>
+    <article class="card">
+      <div class="card-head"><a class="name" href="https://arxiv.org/abs/2612.25177">Does Performance on Educational Tasks Depend on LLMs&#x27; Math Ability?</a></div>
+      <div class="badges"><span class="badge"></span></div>
+      <p class="intro">📝 Announce Type: new Abstract: Large language models (LLMs) increasingly serve as base models for math educational tasks, yet the role of their math ability in downstream educational task performance remains unclear. We in</p>
+      <div class="card-foot"><span></span><a class="cta" href="https://arxiv.org/abs/2612.25177">查看论文 →</a></div>
+    </article>
+    <article class="card">
+      <div class="card-head"><a class="name" href="https://arxiv.org/abs/2612.25189">Towards LLM-Driven Automated Testing of small Uncrewed Aerial Systems</a></div>
+      <div class="badges"><span class="badge"></span></div>
+      <p class="intro">📝 Announce Type: new Abstract: Autonomous small Uncrewed Aerial Systems (sUAS), or drones, are increasingly driven by complex AI components and deployed in safety-critical missions. Their behavior emerges from interactions</p>
+      <div class="card-foot"><span></span><a class="cta" href="https://arxiv.org/abs/2612.25189">查看论文 →</a></div>
+    </article>
+    <article class="card">
+      <div class="card-head"><a class="name" href="https://arxiv.org/abs/2612.25198">A Self-Improving Rubric-Generation Agent for Machine Learning Paper Reproduction</a></div>
+      <div class="badges"><span class="badge"></span></div>
+      <p class="intro">📝 Announce Type: new Abstract: Evaluating agents on long-horizon scientific workflows requires detailed, task-specific criteria that credit meaningful intermediate progress. PaperBench provides such criteria for machine le</p>
+      <div class="card-foot"><span></span><a class="cta" href="https://arxiv.org/abs/2612.25198">查看论文 →</a></div>
+    </article>
+    <article class="card">
+      <div class="card-head"><a class="name" href="https://arxiv.org/abs/2612.25201">Large Language Models on Social Robots: The Cost of Remote Placement and a Pre-Build Decision Procedure</a></div>
+      <div class="badges"><span class="badge"></span></div>
+      <p class="intro">📝 Announce Type: new Abstract: Between 2023 and 2026, social robotics adopted large language models by placing them off the device; this critical review asks what that placement cost in deployment, interaction, and evidenc</p>
+      <div class="card-foot"><span></span><a class="cta" href="https://arxiv.org/abs/2612.25201">查看论文 →</a></div>
+    </article>
+    <article class="card">
+      <div class="card-head"><a class="name" href="https://arxiv.org/abs/2612.25209">MachinePlan-10K: A BRep-Based Synthetic Dataset for Machining Process Planning with Tool-Aware Feature Sampling</a></div>
+      <div class="badges"><span class="badge"></span></div>
+      <p class="intro">📝 Announce Type: new Abstract: We present a dataset developed for machining process planning. The dataset was generated using Siemens Designcenter NX and contains 10,000 unique, validated parts as BRep geometries, along wi</p>
+      <div class="card-foot"><span></span><a class="cta" href="https://arxiv.org/abs/2612.25209">查看论文 →</a></div>
+    </article>
+    <article class="card">
+      <div class="card-head"><a class="name" href="https://arxiv.org/abs/2612.25217">AIDE: End-to-end agentic AI for inverse structural design of stretchable electronics</a></div>
+      <div class="badges"><span class="badge"></span></div>
+      <p class="intro">📝 Announce Type: new Abstract: Stretchable electronics enable intimate integration with soft, curvilinear and dynamic biological tissues, but their structural design remains slow and expertise-intensive because features th</p>
+      <div class="card-foot"><span></span><a class="cta" href="https://arxiv.org/abs/2612.25217">查看论文 →</a></div>
+    </article>
+    <article class="card">
+      <div class="card-head"><a class="name" href="https://arxiv.org/abs/2612.25247">Template-Guided General-Purpose Agent for Closed-Loop TCAD Device Optimization</a></div>
+      <div class="badges"><span class="badge"></span></div>
+      <p class="intro">📝 Announce Type: new Abstract: Conventional technology computer-aided design (TCAD) automation faces challenges arising from complex scripting syntax and demanding debugging requirements. Although existing TCAD agents have</p>
+      <div class="card-foot"><span></span><a class="cta" href="https://arxiv.org/abs/2612.25247">查看论文 →</a></div>
+    </article>
+    <article class="card">
+      <div class="card-head"><a class="name" href="https://arxiv.org/abs/2612.25257">Kinematic analysis of structural mechanics based on AI Agent</a></div>
+      <div class="badges"><span class="badge"></span></div>
+      <p class="intro">📝 Announce Type: new Abstract: Kinematic analysis is a foundational task in structural mechanics for determining the geometric composition and stability of planar bar systems. This paper develops an agent system based on t</p>
+      <div class="card-foot"><span></span><a class="cta" href="https://arxiv.org/abs/2612.25257">查看论文 →</a></div>
+    </article>
+    <article class="card">
+      <div class="card-head"><a class="name" href="https://arxiv.org/abs/2612.25259">TRIDENT: Post-Selection Evidence Accountability for Token-Efficient RAG</a></div>
+      <div class="badges"><span class="badge"></span></div>
+      <p class="intro">📝 Announce Type: new Abstract: RAG systems often verify citations only after retrieval and shortlisting have selected which passages will be tested. A verifier calibrated on random passage--claim pairs is therefore applied</p>
+      <div class="card-foot"><span></span><a class="cta" href="https://arxiv.org/abs/2612.25259">查看论文 →</a></div>
+    </article>
+    <article class="card">
+      <div class="card-head"><a class="name" href="https://arxiv.org/abs/2612.25282">RoVeRSI: Rolling-Verified Recursive Self-Improvement from Noisy Feedback in Batched Data Streams</a></div>
+      <div class="badges"><span class="badge"></span></div>
+      <p class="intro">📝 Announce Type: new Abstract: Recursive self-improvement (RSI) enables AI agents to revise their own configurations using feedback on their behavior, offering a path to automated improvement with less manual engineering.</p>
+      <div class="card-foot"><span></span><a class="cta" href="https://arxiv.org/abs/2612.25282">查看论文 →</a></div>
+    </article>
+    <article class="card">
+      <div class="card-head"><a class="name" href="https://arxiv.org/abs/2612.25357">Toposes as Bridges for Verifying Semantic Interoperability Across Lifecycle Bill-of-Materials Views</a></div>
+      <div class="badges"><span class="badge"></span></div>
+      <p class="intro">📝 Announce Type: new Abstract: This paper introduces a symbolic AI workflow that combines knowledge representation (geometric theories, bridge morphisms) with automated reasoning (SMT solving) to verify semantic correspond</p>
+      <div class="card-foot"><span></span><a class="cta" href="https://arxiv.org/abs/2612.25357">查看论文 →</a></div>
+    </article>
+    <article class="card">
+      <div class="card-head"><a class="name" href="https://arxiv.org/abs/2612.25396">SegFactuals: Formalising and Generating Counterfactual Explanations for Semantic Segmentation</a></div>
+      <div class="badges"><span class="badge"></span></div>
+      <p class="intro">📝 Announce Type: new Abstract: Counterfactual explanations, i.e., visualisations of the closest possible world in which a model would have decided differently, are intuitive and actionable. Yet, counterfactual explanations</p>
+      <div class="card-foot"><span></span><a class="cta" href="https://arxiv.org/abs/2612.25396">查看论文 →</a></div>
+    </article>
+    <article class="card">
+      <div class="card-head"><a class="name" href="https://arxiv.org/abs/2612.25399">Grounding Beats Evolution: An Ablation Study of Literature-Grounded LLM Agents for Alpha Factor Research</a></div>
+      <div class="badges"><span class="badge"></span></div>
+      <p class="intro">📝 Announce Type: new Abstract: Alpha factors are the predictive market signals at the core of systematic investing. Their discovery is automated today by evolutionary search over candidate formulas, and the newest systems</p>
+      <div class="card-foot"><span></span><a class="cta" href="https://arxiv.org/abs/2612.25399">查看论文 →</a></div>
+    </article>
+    <article class="card">
+      <div class="card-head"><a class="name" href="https://arxiv.org/abs/2612.25402">CLAREX: Collaborative Legal Agent Retrieval via term Expansion and query reformulation over graph-based eXperiential memory</a></div>
+      <div class="badges"><span class="badge"></span></div>
+      <p class="intro">📝 Announce Type: new Abstract: Legal article retrieval remains challenging because users often describe legal problems using informal and context-dependent language, whereas legal statutes rely on formal and abstract termi</p>
+      <div class="card-foot"><span></span><a class="cta" href="https://arxiv.org/abs/2612.25402">查看论文 →</a></div>
+    </article>
+    <article class="card">
+      <div class="card-head"><a class="name" href="https://arxiv.org/abs/2612.25417">SkillGEM: Agentic Skill Discovery through Action-Effect Mining - A Case Study on Real-World Robot Garment Manipulation</a></div>
+      <div class="badges"><span class="badge"></span></div>
+      <p class="intro">📝 Announce Type: new Abstract: Recent advances in vision-language agents have enabled strong zero-shot performance on semantically grounded robot manipulation tasks, such as long-horizon pick-and-place tasks. However, thei</p>
+      <div class="card-foot"><span></span><a class="cta" href="https://arxiv.org/abs/2612.25417">查看论文 →</a></div>
+    </article>
+    <article class="card">
+      <div class="card-head"><a class="name" href="https://arxiv.org/abs/2612.25425">MoMo: Incremental Motion Modeling for Efficient Monocular 4D Gaussian Reconstruction</a></div>
+      <div class="badges"><span class="badge"></span></div>
+      <p class="intro">📝 Announce Type: new Abstract: 4D reconstruction from a single casual video is highly underconstrained. One of the competitive directions for solving monocular dynamic reconstruction remains the low-rank motion model, popu</p>
+      <div class="card-foot"><span></span><a class="cta" href="https://arxiv.org/abs/2612.25425">查看论文 →</a></div>
+    </article>
+    <article class="card">
+      <div class="card-head"><a class="name" href="https://arxiv.org/abs/2612.25428">CulTURLU: Learning Turkish Culture, Keeping General Skills</a></div>
+      <div class="badges"><span class="badge"></span></div>
+      <p class="intro">📝 Announce Type: new Abstract: Open language models are trained mostly on English text and often give fluent but incorrect answers about the culture of less-represented languages such as Turkish. The goal was to produce sm</p>
+      <div class="card-foot"><span></span><a class="cta" href="https://arxiv.org/abs/2612.25428">查看论文 →</a></div>
+    </article>
+    <article class="card">
+      <div class="card-head"><a class="name" href="https://arxiv.org/abs/2612.25438">Temporal Accuracy Changes and Prompt Sensitivity in Zero-Shot LLM Classifiers</a></div>
+      <div class="badges"><span class="badge"></span></div>
+      <p class="intro">📝 Announce Type: new Abstract: A later-to-earlier accuracy ratio, termed the Drift Responsiveness Score (DRS) in this study, describes relative performance change, but does not distinguish changing class proportions from c</p>
+      <div class="card-foot"><span></span><a class="cta" href="https://arxiv.org/abs/2612.25438">查看论文 →</a></div>
+    </article>
+    <article class="card">
+      <div class="card-head"><a class="name" href="https://arxiv.org/abs/2612.25443">Auditing Recall of Named Entity Recognition Systems via Representative Sentence Sampling</a></div>
+      <div class="badges"><span class="badge"></span></div>
+      <p class="intro">📝 Announce Type: new Abstract: A deployed named entity recognition (NER) system&#x27;s misses leave no trace in its output, so its recall on a new, unlabeled corpus cannot be measured from predictions alone. We run several hete</p>
+      <div class="card-foot"><span></span><a class="cta" href="https://arxiv.org/abs/2612.25443">查看论文 →</a></div>
+    </article>
+    <article class="card">
+      <div class="card-head"><a class="name" href="https://arxiv.org/abs/2612.25449">Learning Latent Specifications from Structural Peers</a></div>
+      <div class="badges"><span class="badge"></span></div>
+      <p class="intro">📝 Announce Type: new Abstract: Evaluating software correctness, from testing to formal verification, requires validating a program against a complete set of specifications, yet many codebases lack complete descriptions of</p>
+      <div class="card-foot"><span></span><a class="cta" href="https://arxiv.org/abs/2612.25449">查看论文 →</a></div>
+    </article>
+    <article class="card">
+      <div class="card-head"><a class="name" href="https://arxiv.org/abs/2612.25450">When Agreement Breaks: How LLMs Handle Competing Nouns in Center Embedding</a></div>
+      <div class="badges"><span class="badge"></span></div>
+      <p class="intro">📝 Announce Type: new Abstract: Does agreement at an embedded verb location depend on the number of a noun that precedes the noun it is supposed to match? And can we expect more grammatical accuracy as models scale? We crea</p>
+      <div class="card-foot"><span></span><a class="cta" href="https://arxiv.org/abs/2612.25450">查看论文 →</a></div>
+    </article>
+    <article class="card">
+      <div class="card-head"><a class="name" href="https://arxiv.org/abs/2612.25461">SkipStop: Self-Distilling Whether and How Long to Think without a Verifier</a></div>
+      <div class="badges"><span class="badge"></span></div>
+      <p class="intro">📝 Announce Type: new Abstract: Hybrid reasoning models leave it to the user whether to think, and once thinking, they often think far longer than a problem requires. Existing methods learn the choice by reinforcement learn</p>
+      <div class="card-foot"><span></span><a class="cta" href="https://arxiv.org/abs/2612.25461">查看论文 →</a></div>
+    </article>
+    <article class="card">
+      <div class="card-head"><a class="name" href="https://arxiv.org/abs/2612.25471">Can LLMs Plan Without PDDL Post-Training?</a></div>
+      <div class="badges"><span class="badge"></span></div>
+      <p class="intro">📝 Announce Type: new Abstract: In the last few years, large language models (LLMs) have improved their capabilities in PDDL planning. The main driver of this improvement is the so-called post-training of reasoning models:</p>
+      <div class="card-foot"><span></span><a class="cta" href="https://arxiv.org/abs/2612.25471">查看论文 →</a></div>
+    </article>
+    <article class="card">
+      <div class="card-head"><a class="name" href="https://arxiv.org/abs/2612.25473">Geometry-Conditioned Post-Training: Teaching Diffusion Priors to Use Exact Measurement Geometry in Inverse Problems</a></div>
+      <div class="badges"><span class="badge"></span></div>
+      <p class="intro">📝 Announce Type: new Abstract: Pretrained diffusion models provide powerful image priors for inverse problems, but training-free methods often require expensive sampling for each new observation. Exact Posterior Score (EPS</p>
+      <div class="card-foot"><span></span><a class="cta" href="https://arxiv.org/abs/2612.25473">查看论文 →</a></div>
+    </article>
+    <article class="card">
+      <div class="card-head"><a class="name" href="https://arxiv.org/abs/2612.25474">Improving Counterfactual Action Faithfulness for Surgical World Models</a></div>
+      <div class="badges"><span class="badge"></span></div>
+      <p class="intro">📝 Announce Type: new Abstract: SAFE (Surgical Action-Faithfulness Evaluation) benchmarks command response in surgical video world models and consequence accuracy where exact outcomes are known. Across five datasets, it com</p>
+      <div class="card-foot"><span></span><a class="cta" href="https://arxiv.org/abs/2612.25474">查看论文 →</a></div>
+    </article>
+    <article class="card">
+      <div class="card-head"><a class="name" href="https://arxiv.org/abs/2612.25477">BaLeQA: A Benchmark for Bangla Legal Question Answering</a></div>
+      <div class="badges"><span class="badge"></span></div>
+      <p class="intro">📝 Announce Type: new Abstract: Large language models (LLMs) have demonstrated promising capabilities in legal knowledge and reasoning, yet their performance remains underexplored in low-resource languages and jurisdiction-</p>
+      <div class="card-foot"><span></span><a class="cta" href="https://arxiv.org/abs/2612.25477">查看论文 →</a></div>
+    </article>
+    <article class="card">
+      <div class="card-head"><a class="name" href="https://arxiv.org/abs/2612.25488">Cross-Dataset Transfer in Open-Set Writer Identification: From Hand-Drawn Circles to Handwritten Pages</a></div>
+      <div class="badges"><span class="badge"></span></div>
+      <p class="intro">📝 Announce Type: new Abstract: Open-set writer identification requires assigning samples from known writers to their identities while rejecting samples from unseen writers. Most writer-identification benchmarks use full ha</p>
+      <div class="card-foot"><span></span><a class="cta" href="https://arxiv.org/abs/2612.25488">查看论文 →</a></div>
+    </article>
+    </div></section>
+</div></body></html>
