@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>每日技术雷达 · 2026-12-18</title>
+<style>
+  :root { --bg:#f4f6fb; --card:#fff; --ink:#1f2430; --sub:#6b7280; --line:#e7eaf2;
+           --accent:#4f6ef7; --accent-soft:#eef1ff; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink);
+         font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif; line-height:1.6; }
+  .wrap { max-width:1080px; margin:0 auto; padding:28px 18px 60px; }
+  header { background:linear-gradient(135deg,#4f6ef7,#7a5cf0); color:#fff;
+            border-radius:18px; padding:26px 28px; margin-bottom:22px; }
+  header h1 { margin:0 0 6px; font-size:22px; }
+  header p { margin:0; opacity:.9; font-size:14px; }
+  h2 { font-size:17px; margin:26px 0 12px; padding-left:10px; border-left:4px solid var(--accent); }
+  .grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(310px,1fr)); gap:14px; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:14px;
+           padding:16px; display:flex; flex-direction:column; gap:10px; }
+  .card:hover { box-shadow:0 6px 20px rgba(79,110,247,.12); }
+  .card-head { display:flex; justify-content:space-between; gap:8px; align-items:flex-start; }
+  .name { font-weight:700; font-size:15px; color:var(--ink); text-decoration:none; word-break:break-all; }
+  .name:hover { color:var(--accent); }
+  .new { font-size:13px; }
+  .badges { display:flex; flex-wrap:wrap; gap:6px; }
+  .badge { font-size:12px; color:var(--sub); background:var(--bg); border-radius:999px; padding:3px 10px; }
+  .badge.lang { color:var(--accent); background:var(--accent-soft); }
+  .intro { margin:0; font-size:14px; color:#333845; flex:1; }
+  .card-foot { display:flex; justify-content:space-between; align-items:center; }
+  .cta { font-size:13px; color:var(--accent); text-decoration:none; font-weight:600; }
+</style>
+</head>
+<body><div class="wrap">
+  <header><h1>📡 每日技术雷达</h1>
+  <p>2026-12-18 · 无人机巡检 / 电力视觉缺陷检测 / AI 编程 / AI 应用 / Agent / RAG / LLM 模型与推理 / Skills / MCP / 提示词生态 / 本体 / 知识图谱 / 语义网 · 每日自动更新</p></header>
+  
+    <section><h2>一、GitHub 新星库（近 7 天新建）</h2><div class="grid">
+    <article class="card">
+      <div class="card-head"><a class="name" href="https://github.com/huistudio8445/dji-terra">huistudio8445/dji-terra</a></div>
+      <div class="badges">
+        <span class="badge">⭐ 186</span>
+        <span class="badge">🍴 0</span>
+        <span class="badge lang">Rust</span>
+      </div>
+      <p class="intro">📝 DJI Terra是一款无人机测绘软件，可在Windows系统上将飞行图像转换为2D地图和3D模型，用于测绘和巡检工作。</p>
+      <div class="card-foot"><span></span><a class="cta" href="https://github.com/huistudio8445/dji-terra">访问仓库 →</a></div>
+    </article>
+    <article class="card">
+      <div class="card-head"><a class="name" href="https://github.com/garcia-kai/coge">garcia-kai/coge</a></div>
+      <div class="badges">
+        <span class="badge">⭐ 190</span>
+        <span class="badge">🍴 0</span>
+        <span class="badge lang">Rust</span>
+      </div>
+      <p class="intro">📝 对于希望拥有私人人工智能编码助手的开发者来说，Coge是一款在Windows上运行的应用程序，它可以运行本地模型并回答有关您自己代码库的问题。</p>
+      <div class="card-foot"><span></span><a class="cta" href="https://github.com/garcia-kai/coge">访问仓库 →</a></div>
+    </article>
+    <article class="card">
+      <div class="card-head"><a class="name" href="https://github.com/zach0028/oxil">zach0028/oxil</a></div>
+      <div class="badges">
+        <span class="badge">⭐ 67</span>
+        <span class="badge">🍴 3</span>
+        <span class="badge lang">Rust</span>
+      </div>
+      <p class="intro">📝 适用于 Apple Silicon 的底层 Rust 和自定义 Metal LLM/VLM 推理引擎。</p>
+      <div class="card-foot"><span></span><a class="cta" href="https://github.com/zach0028/oxil">访问仓库 →</a></div>
+    </article>
+    <article class="card">
+      <div class="card-head"><a class="name" href="https://github.com/itsthecsguy/loopy">itsthecsguy/loopy</a></div>
+      <div class="badges">
+        <span class="badge">⭐ 40</span>
+        <span class="badge">🍴 6</span>
+        <span class="badge lang">Rust</span>
+      </div>
+      <p class="intro">📝 使用 Rust、CUDA 和 Metal 的自托管 LLM 推理引擎</p>
+      <div class="card-foot"><span></span><a class="cta" href="https://github.com/itsthecsguy/loopy">访问仓库 →</a></div>
+    </article>
+    <article class="card">
+      <div class="card-head"><a class="name" href="https://github.com/h9-tec/llm-application-system-design">h9-tec/llm-application-system-design</a></div>
+      <div class="badges">
+        <span class="badge">⭐ 85</span>
+        <span class="badge">🍴 8</span>
+        <span class="badge lang">—</span>
+      </div>
+      <p class="intro">📝 构建可靠 LLM 应用的工程领域指南：推理、上下文、检索、工具、工作流、代理、评估和运营。</p>
+      <div class="card-foot"><span></span><a class="cta" href="https://github.com/h9-tec/llm-application-system-design">访问仓库 →</a></div>
+    </article>
+    <article class="card">
+      <div class="card-head"><a class="name" href="https://github.com/bytedance/Invariant-kernel">bytedance/Invariant-kernel</a></div>
+      <div class="badges">
+        <span class="badge">⭐ 28</span>
+        <span class="badge">🍴 4</span>
+        <span class="badge lang">Python</span>
+      </div>
+      <p class="intro">📝 用于 LLM 强化学习、训练和推理的快速且位一致的内核</p>
+      <div class="card-foot"><span></span><a class="cta" href="https://github.com/bytedance/Invariant-kernel">访问仓库 →</a></div>
+    </article>
+    <article class="card">
+      <div class="card-head"><a class="name" href="https://github.com/aktor-lab/cuda-xray">aktor-lab/cuda-xray</a></div>
+      <div class="badges">
+        <span class="badge">⭐ 20</span>
+        <span class="badge">🍴 2</span>
+        <span class="badge lang">Python</span>
+      </div>
+      <p class="intro">📝 针对 NVIDIA Ampere、Ada 和 Blackwell 的 CUDA 内核 X 射线 — SASS/PTX 分析、CUPTI/nsys 性能分析、漂移门控 ABBA 基准测试以及用于 LLM 推理优化的代理技能</p>
+      <div class="card-foot"><span></span><a class="cta" href="https://github.com/aktor-lab/cuda-xray">访问仓库 →</a></div>
+    </article>
+    <article class="card">
+      <div class="card-head"><a class="name" href="https://github.com/Realfromburst/multiple-search-engine-mcp">Realfromburst/multiple-search-engine-mcp</a></div>
+      <div class="badges">
+        <span class="badge">⭐ 22</span>
+        <span class="badge">🍴 0</span>
+        <span class="badge lang">Python</span>
+      </div>
+      <p class="intro">📝 多搜索引擎 MCP 是一款模型上下文协议服务器，可统一处理来自多个网页搜索引擎提供商（如 Google、Tavily、DuckDuckGo 和 Brave）的查询，并具备自动回退功能。人工智能开发者和自动化工程师</p>
+      <div class="card-foot"><span></span><a class="cta" href="https://github.com/Realfromburst/multiple-search-engine-mcp">访问仓库 →</a></div>
+    </article>
+    </div></section>
+    <section><h2>二、GitHub 活跃热库（24h 内更新）</h2><div class="grid">
+    <article class="card">
+      <div class="card-head"><a class="name" href="https://github.com/morluto/rea">morluto/rea</a></div>
+      <div class="badges">
+        <span class="badge">⭐ 503.1k</span>
+        <span class="badge">🍴 120.4k</span>
+        <span class="badge lang">TypeScript</span>
+      </div>
+      <p class="intro">📝 对任何事物进行逆向工程，重新构想一切。对从应用程序行为到原生二进制文件的任何内容进行逆向工程。 Discord： https://discord.gg/reatools</p>
+      <div class="card-foot"><span></span><a class="cta" href="https://github.com/morluto/rea">访问仓库 →</a></div>
+    </article>
+    <article class="card">
+      <div class="card-head"><a class="name" href="https://github.com/NousResearch/hermes-agent">NousResearch/hermes-agent</a></div>
+      <div class="badges">
+        <span class="badge">⭐ 274.0k</span>
+        <span class="badge">🍴 62.6k</span>
+        <span class="badge lang">Python</span>
+      </div>
+      <p class="intro">📝 与您共同成长的代理商</p>
+      <div class="card-foot"><span></span><a class="cta" href="https://github.com/NousResearch/hermes-agent">访问仓库 →</a></div>
+    </article>
+    <article class="card">
+      <div class="card-head"><a class="name" href="https://github.com/anomalyco/opencode">anomalyco/opencode</a></div>
+      <div class="badges">
+        <span class="badge">⭐ 234.0k</span>
+        <span class="badge">🍴 32.2k</span>
+        <span class="badge lang">Rust</span>
+      </div>
+      <p class="intro">📝 开源编码代理。</p>
+      <div class="card-foot"><span></span><a class="cta" href="https://github.com/anomalyco/opencode">访问仓库 →</a></div>
+    </article>
+    <article class="card">
+      <div class="card-head"><a class="name" href="https://github.com/n8n-io/n8n">n8n-io/n8n</a></div>
+      <div class="badges">
+        <span class="badge">⭐ 214.5k</span>
+        <span class="badge">🍴 61.9k</span>
+        <span class="badge lang">TypeScript</span>
+      </div>
+      <p class="intro">📝 具备原生 AI 功能的公平代码工作流自动化平台。将可视化构建与自定义代码相结合，支持自托管或云端部署，提供 400 多种集成。</p>
+      <div class="card-foot"><span></span><a class="cta" href="https://github.com/n8n-io/n8n">访问仓库 →</a></div>
+    </article>
+    <article class="card">
+      <div class="card-head"><a class="name" href="https://github.com/ultraworkers/claw-code">ultraworkers/claw-code</a></div>
+      <div class="badges">
+        <span class="badge">⭐ 194.4k</span>
+        <span class="badge">🍴 106.6k</span>
+        <span class="badge lang">Rust</span>
+      </div>
+      <p class="intro">📝 由代理程序管理的博物馆展览，使用 Rust 和 Gajae-Code/LazyCodex 构建——开发和维护无需人工干预。</p>
+      <div class="card-foot"><span></span><a class="cta" href="https://github.com/ultraworkers/claw-code">访问仓库 →</a></div>
+    </article>
+    <article class="card">
+      <div class="card-head"><a class="name" href="https://github.com/stablyai/orca">stablyai/orca</a></div>
+      <div class="badges">
+        <span class="badge">⭐ 192.6k</span>
+        <span class="badge">🍴 12.4k</span>
+        <span class="badge lang">TypeScript</span>
+      </div>
+      <p class="intro">📝 Orca 让您可以使用自己的订阅（例如 Claude Code、Grok、Agy、Codex）来运行一组机器人。适用于桌面端、移动端和远程运行时。</p>
+      <div class="card-foot"><span></span><a class="cta" href="https://github.com/stablyai/orca">访问仓库 →</a></div>
+    </article>
+    <article class="card">
+      <div class="card-head"><a class="name" href="https://github.com/ollama/ollama">ollama/ollama</a></div>
+      <div class="badges">
+        <span class="badge">⭐ 190.6k</span>
+        <span class="badge">🍴 19.7k</span>
+        <span class="badge lang">Go</span>
+      </div>
+      <p class="intro">📝 使用 Inkling、Kimi、GLM、MiniMax、DeepSeek、gpt-oss、Qwen、Gemma 和其他模型快速上手。</p>
+      <div class="card-foot"><span></span><a class="cta" href="https://github.com/ollama/ollama">访问仓库 →</a></div>
+    </article>
+    <article class="card">
+      <div class="card-head"><a class="name" href="https://github.com/Significant-Gravitas/AutoGPT">Significant-Gravitas/AutoGPT</a></div>
+      <div class="badges">
+        <span class="badge">⭐ 188.6k</span>
+        <span class="badge">🍴 45.8k</span>
+        <span class="badge lang">Python</span>
+      </div>
+      <p class="intro">📝 AutoGPT为您提供一支由人工智能专家组成的团队，负责研究、内容、销售和运营。使用托管平台，或使用您自己的基础设施和模型访问权限进行自托管。</p>
+      <div class="card-foot"><span></span><a class="cta" href="https://github.com/Significant-Gravitas/AutoGPT">访问仓库 →</a></div>
+    </article>
+    </div></section>
+    <section><h2>三、Hugging Face 论文日榜</h2><div class="grid">
+    <article class="card">
+      <div class="card-head"><a class="name" href="https://huggingface.co/papers/2612.22396">HiDream Video: Advancing Physical and Causal Intelligence from Native Generation to Agentic, Programmable, and Interactive Worlds</a></div>
+      <div class="badges"><span class="badge">👍238</span></div>
+      <p class="intro">📝 视频生成智能不仅取决于视觉保真度，还取决于逼真的物理动态和因果关系。本报告将介绍一系列 HiDream Video 模型，即 HiDream-O1-Video 和 HiDream-A</p>
+      <div class="card-foot"><span></span><a class="cta" href="https://huggingface.co/papers/2612.22396">查看论文 →</a></div>
+    </article>
+    <article class="card">
+      <div class="card-head"><a class="name" href="https://huggingface.co/papers/2612.02442">Freehand: The Bitter Lesson Comes to Agent Harnesses</a></div>
+      <div class="badges"><span class="badge">👍124</span></div>
+      <p class="intro">📝 “苦涩的教训”认为，我们嵌入人工智能系统中的知识最初会有所帮助，但最终会被通用方法所超越。我们表明，这一教训现在已经适用于智能体框架。主流的控制框架在很大程度上决定了</p>
+      <div class="card-foot"><span></span><a class="cta" href="https://huggingface.co/papers/2612.02442">查看论文 →</a></div>
+    </article>
+    <article class="card">
+      <div class="card-head"><a class="name" href="https://huggingface.co/papers/2612.15631">Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation</a></div>
+      <div class="badges"><span class="badge">👍95</span></div>
+      <p class="intro">📝 语言通过字符传达意义，图像和视频以像素捕捉外观和运动，而音频则以波形记录声音。在这些表征方式中，只有语言在……层面上具有明确的语义。</p>
+      <div class="card-foot"><span></span><a class="cta" href="https://huggingface.co/papers/2612.15631">查看论文 →</a></div>
+    </article>
+    <article class="card">
+      <div class="card-head"><a class="name" href="https://huggingface.co/papers/2412.20138">TradingAgents: Multi-Agents LLM Financial Trading Framework</a></div>
+      <div class="badges"><span class="badge">👍177</span></div>
+      <p class="intro">📝 在使用由大型语言模型（LLM）驱动的智能体群体进行自动化问题求解方面，已经取得了显著进展。在金融领域，人们的工作主要集中在处理特定任务的单智能体系统上。</p>
+      <div class="card-foot"><span></span><a class="cta" href="https://huggingface.co/papers/2412.20138">查看论文 →</a></div>
+    </article>
+    <article class="card">
+      <div class="card-head"><a class="name" href="https://huggingface.co/papers/2605.03042">ARIS: Autonomous Research via Adversarial Multi-Agent Collaboration</a></div>
+      <div class="badges"><span class="badge">👍162</span></div>
+      <p class="intro">📝 本报告介绍了 ARIS（Auto-Research-in-sleep），这是一个用于自主研究的开源研究工具，包括其架构、保障机制和早期部署经验。代理系统 (agent sy) 的性能</p>
+      <div class="card-foot"><span></span><a class="cta" href="https://huggingface.co/papers/2605.03042">查看论文 →</a></div>
+    </article>
+    <article class="card">
+      <div class="card-head"><a class="name" href="https://huggingface.co/papers/2606.23050">Unlimited OCR Works</a></div>
+      <div class="badges"><span class="badge">👍114</span></div>
+      <p class="intro">📝 最近，以 DeepSeek OCR 为代表的端到端 OCR 模型再次将 OCR 推向了聚光灯下。一种普遍的观点是，使用大型语言模型（LLM）作为解码器，可以让模型利用……</p>
+      <div class="card-foot"><span></span><a class="cta" href="https://huggingface.co/papers/2606.23050">查看论文 →</a></div>
+    </article>
+    <article class="card">
+      <div class="card-head"><a class="name" href="https://huggingface.co/papers/2509.22186">MinerU2.5: A Decoupled Vision-Language Model for Efficient
+  High-Resolution Document Parsing</a></div>
+      <div class="badges"><span class="badge">👍184</span></div>
+      <p class="intro">📝 我们隆重推出 MinerU2.5，这是一款拥有 12 亿参数的文档解析视觉-语言模型，在保持卓越计算效率的同时，实现了最先进的识别准确性。我们的方法采用从粗到</p>
+      <div class="card-foot"><span></span><a class="cta" href="https://huggingface.co/papers/2509.22186">查看论文 →</a></div>
+    </article>
+    <article class="card">
+      <div class="card-head"><a class="name" href="https://huggingface.co/papers/2309.06180">Efficient Memory Management for Large Language Model Serving with
+  PagedAttention</a></div>
+      <div class="badges"><span class="badge">👍83</span></div>
+      <p class="intro">📝 大型语言模型（LLM）的高吞吐量服务需要一次性批量处理足够多的请求。然而，现有系统面临挑战，因为每个请求的键值缓存（KV 缓存）内存都非常大，而且</p>
+      <div class="card-foot"><span></span><a class="cta" href="https://huggingface.co/papers/2309.06180">查看论文 →</a></div>
+    </article>
+    <article class="card">
+      <div class="card-head"><a class="name" href="https://huggingface.co/papers/2310.10688">A decoder-only foundation model for time-series forecasting</a></div>
+      <div class="badges"><span class="badge">👍48</span></div>
+      <p class="intro">📝 受自然语言处理（NLP）领域大型语言模型近期取得的进展的启发，我们设计了一种用于预测的时间序列基础模型，该模型在各种公开数据上具有开箱即用的零样本性能。</p>
+      <div class="card-foot"><span></span><a class="cta" href="https://huggingface.co/papers/2310.10688">查看论文 →</a></div>
+    </article>
+    <article class="card">
+      <div class="card-head"><a class="name" href="https://huggingface.co/papers/2605.23904">SkillOpt: Executive Strategy for Self-Evolving Agent Skills</a></div>
+      <div class="badges"><span class="badge">👍218</span></div>
+      <p class="intro">📝 如今的代理技能是手工打造的、一次性生成的，或者是通过松散控制的自我修订演化而来的，这些技能都不具备深度学习优化器的行为特征，也没有一种技能能够可靠地自我改进。</p>
+      <div class="card-foot"><span></span><a class="cta" href="https://huggingface.co/papers/2605.23904">查看论文 →</a></div>
+    </article>
+    </div></section>
+</div></body></html>
